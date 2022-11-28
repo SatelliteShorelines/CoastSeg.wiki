@@ -24,129 +24,10 @@ The hope is to provide a standardized workflow that does not involve external pr
 
 3. CoastSeg will eventually facilitate custom image segmentation and mapping, by helping implement models that you have trained using [Segmentation Gym](https://github.com/Doodleverse/segmentation_gym) and [Doodler](https://github.com/Doodleverse/dash_doodler) models
     
-# Installation Instructions
-
-**Looking to Contribute?**
-
-- See our contribution guide to see how to install coastseg for contributing: [contribution guide](#contribution-guide)
-
-### **Create an environment with Anaconda**
-
-In order to use Coastseg you need to install Python packages in an environment. We recommend you use [Anaconda](https://www.anaconda.com/products/distribution) to install the python packages in an environment for Coastseg.
-
-After you install Anaconda on your PC, open the Anaconda prompt or Terminal in in Mac and Linux and use the `cd` command (change directory) to go the folder where you have downloaded the Coastseg repository.
-
-Create a new environment named `coastseg` with all the required packages by entering these commands:
-
-### **Install Coastseg From PyPi** (Highly Recommended)
-
----
-
-1. Create an Anaconda environment
-
-- We will install the CoastSeg package and its dependencies in this environment.
-  ```bash
-  conda create --name coastseg python=3.9 -y
-  ```
-
-2. Activate your conda environment
-   ```bash
-   conda activate coastseg
-   ```
-
-- If you have successfully activated coastseg you should see that your terminal's command line prompt should now start with `(coastseg)`.
-
-<img src="https://user-images.githubusercontent.com/61564689/184215725-3688aedb-e804-481d-bbb6-8c33b30c4607.png" 
-     alt="coastseg activated in anaconda prompt" width="350" height="150">
-
-3. Install geopandas with Conda
-   - [Geopandas](https://geopandas.org/en/stable/) has [GDAL](https://gdal.org/) as a dependency so its best to install it with conda.
-   - Make sure to install geopandas from the `conda-forge` channel to ensure you get the latest version.
-   - Make sure to install both jupyter and geopandas from the conda forge channel to avoid dependency conflicts
-     ```bash
-     conda install -c conda-forge jupyter geopandas -y
-     ```
-4. Install the CoastSeg from PyPi
-   ```bash
-   pip install coastseg
-   ```
-
-**All the Installation Commands:**
-
-```bash
-conda create --name coastseg python=3.9 -y
-conda activate coastseg
-conda install -c conda-forge jupyter geopandas -y
-pip install coastseg
-```
-
-### **Install CoastSeg Locally (Without PyPi package)**
-
----
-
-1. Clone the CoastSeg repo:
-   ```bash
-   git clone --depth 1 https://github.com/SatelliteShorelines/CoastSeg.git
-   ```
-
-- `--depth 1` : means "give me only the present code, not the whole history of git commits" - this saves disk space, and time
-
-1. Create an Anaconda environment
-
-- We will install the CoastSeg package and its dependencies in this environment.
-  ```bash
-  conda create --name coastseg python=3.9 -y
-  ```
-
-2. Activate your conda environment
-   ```bash
-   conda activate coastseg
-   ```
-
-- If you have successfully activated coastseg you should see that your terminal's command line prompt should now start with `(coastseg)`.
-
-<img src="https://user-images.githubusercontent.com/61564689/184215725-3688aedb-e804-481d-bbb6-8c33b30c4607.png" 
-     alt="coastseg activated in anaconda prompt" width="350" height="150">
-
-3. Install geopandas with Conda
-   - [Geopandas](https://geopandas.org/en/stable/) has [GDAL](https://gdal.org/) as a dependency so its best to install it with conda.
-   - Make sure to install geopandas from the `conda-forge` channel to ensure you get the latest version.
-   ```bash
-   conda install -c conda-forge jupyter geopandas -y
-   ```
-4. Clone the CoastSeg Repository
-
-```bash
-  git clone https://github.com/SatelliteShorelines/CoastSeg.git
-```
-
-6. Install the coastseg pip package
-
-- `-e` (editable install flag) install coastseg using the `pyproject.toml` located in coastseg's directory to install the coastseg package. See [pip documentation for -e](https://pip.pypa.io/en/stable/topics/local-project-installs/#:~:text=Editable%20installs%20allow%20you%20to,added%20to%20Python's%20import%20path.) for more information on how editable installations work.
-- By making an editable install you won't need to install the coastseg files from pypi and will have all the files you need to develop with coastseg added to your python path. Using an editable install will avoid any import errors caused by not installing the package from pypi.
-  ```bash
-  pip install -e .
-  ```
-
-### **Having Installation Errors?**
-
-Use the command `conda clean --all` to clean old packages from your anaconda base environment. Ensure you are not in your coastseg environment or any other environment by running `conda deactivate`, to deactivate any environment you're in before running `conda clean --all`. It is recommended that you have Anaconda prompt (terminal for Mac and Linux) open as an administrator before you attempt to install `coastseg` again.
-
-#### Conda Clean Steps
-
-```bash
-conda deactivate
-conda clean --all
-```
-
-# How to Use Coastseg
-
-Hi there! This section is still under active development. So it may not be that helpful to you. If you have any suggestions of what you'd tutorials or guides you'd like submit an issue.
-
-- @todo add screenshots and a full guide on how to use coastseg
 
 ## How to Start Coastseg
-
+- Make sure you've created the coastseg environment and installed all the necessary packages before starting coastseg
+- View the installation instructions https://github.com/SatelliteShorelines/CoastSeg/wiki/Install-Instructions
 1. Change to the CoastSeg Directory
 
 - In your command prompt or terminal run the `cd` (change directory) command to the CoastSeg directory
@@ -167,8 +48,6 @@ Hi there! This section is still under active development. So it may not be that 
    jupyter lab custom_map.ipynb
    ```
 
-- @ add screenshot and official notebook
-
 ## How to Sign up to use Google Earth Engine Python API
 
 First, you need to request access to Google Earth Engine at https://signup.earthengine.google.com/. It takes about 1 day for Google to approve requests.
@@ -187,9 +66,6 @@ Thanks @kvos for this awesome guide!
 ## How to Download Imagery
 
 1. Authenticate with Google Earth Engine (GEE)
-
-- @todo show screenshots of login process
-
 2. Select your Download Settings
 3. Load Your Download Settings to CoastSeg
 4. Create the CoastSeg Dashbaord and Map
@@ -201,53 +77,23 @@ Thanks @kvos for this awesome guide!
 
 - Downloads are organized by ROI id and labeled with the date and time they were downloaded
 
-## How to Load Configs
+## How to use the Map
+See https://github.com/SatelliteShorelines/CoastSeg/wiki/How-to-Use-the-Map
 
-- @todo add a screenshot of a sample config
-- only `.geojson` files can be loaded as configs
-- Save a config file with `Save Config` button
+## How to Use the Settings
+See https://github.com/SatelliteShorelines/CoastSeg/wiki/Settings
 
-## How to Save Your Drawings to Geojson
+## What is an ROI (Region of Interest)?
+See https://github.com/SatelliteShorelines/CoastSeg/wiki/What-is-an-ROI%3F
 
 ## How to Extract Shorelines
+See https://github.com/SatelliteShorelines/CoastSeg/wiki/How-to-Extract-Shorelines
+
+## How to Save and Load the Map State from Config Files
+See https://github.com/SatelliteShorelines/CoastSeg/wiki/How-to-Use-Config-Files
 
 ## How to Extract Transects Cross Distances for Extracted Shorelines
-
----
-
-# Contribution Guide
-
-This guide walks you through how to contribute to the coastseg project. It will explain how to install development dependencies.
-
-### Install the Codebase
-
-1. git clone your fork of coastseg onto your local computer
-
-   ```bash
-   git clone https://github.com/your-username/CoastSeg.git
-   ```
-
-2. Change to the directory containing CoastSeg project
-   ```bash
-   cd CoastSeg
-   ```
-3. To push your changes to the CoastSeg later on add CoastSeg as an upstream repository:
-   <br> @todo replace with the official CoastSeg repo
-   ```bash
-   git remote add upstream https://github.com/SatelliteShorelines/CoastSeg.git
-   ```
-
-- **upstream**: refers to the official CoastSeg repository hosted on GitHub
-- **origin** :refers to your personal fork on your computer
-
-4. Install your package locally as a pip editable installation
-   ```bash
-   pip install -e .
-   ```
-
-### Create Development Environment
-
-To correctly create your development environment make sure you run all these commands within the directory where coastseg's source code is installed. The contents of the directory should be similar to the following:
+See https://github.com/SatelliteShorelines/CoastSeg/wiki/How-to-Calculate-Transect-Cross-Distance-for-Extracted-Shorelines
 
 ### CoastSeg Directory Structure
 
