@@ -36,9 +36,9 @@ Create a new environment named `coastseg` with all the required packages by ente
 3. Install geopandas with Conda
    - [Geopandas](https://geopandas.org/en/stable/) has [GDAL](https://gdal.org/) as a dependency so its best to install it with conda.
    - Make sure to install geopandas from the `conda-forge` channel to ensure you get the latest version.
-   - Make sure to install both jupyter and geopandas from the conda forge channel to avoid dependency conflicts
+   - Make sure to install both jupyterlab and geopandas from the conda forge channel to avoid dependency conflicts
      ```bash
-     conda install -c conda-forge jupyter geopandas -y
+     conda install -c conda-forge jupyterlab geopandas -y
      ```
 4. Install the CoastSeg from PyPi
    ```bash
@@ -50,7 +50,7 @@ Create a new environment named `coastseg` with all the required packages by ente
 ```bash
 conda create --name coastseg python=3.9 -y
 conda activate coastseg
-conda install -c conda-forge jupyter geopandas -y
+conda install -c conda-forge jupyterlab geopandas -y
 pip install coastseg
 ```
 
@@ -83,10 +83,10 @@ pip install coastseg
      alt="coastseg activated in anaconda prompt" width="350" height="150">
 
 3. Install geopandas with Conda
-   - [Geopandas](https://geopandas.org/en/stable/) has [GDAL](https://gdal.org/) as a dependency so its best to install it with conda.
+   - [Geopandas](https://geopandas.org/en/stable/) has [GDAL](https://gdal.org/) as a dependency so it's best to install it with conda.
    - Make sure to install geopandas from the `conda-forge` channel to ensure you get the latest version.
    ```bash
-   conda install -c conda-forge jupyter geopandas -y
+   conda install -c conda-forge jupyterlab geopandas -y
    ```
 4. Clone the CoastSeg Repository
 
