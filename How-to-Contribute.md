@@ -1,3 +1,30 @@
+This guide walks you through how to contribute to the coastseg project. It will explain how to install development dependencies.
+
+### Install the Codebase
+
+1. git clone your fork of coastseg onto your local computer
+
+   ```bash
+   git clone https://github.com/your-username/CoastSeg.git
+   ```
+
+2. Change to the directory containing CoastSeg project
+   ```bash
+   cd CoastSeg
+   ```
+3. To push your changes to the CoastSeg later on add CoastSeg as an upstream repository:
+
+   ```bash
+   git remote add upstream https://github.com/SatelliteShorelines/CoastSeg.git
+   ```
+
+- **upstream**: refers to the official CoastSeg repository hosted on GitHub
+- **origin** :refers to your personal fork on your computer
+
+4. Install your package locally as a pip editable installation
+   ```bash
+   pip install -e .
+   ```
 ## Install The Development Environment
 
 1. Go to the location where CoastSeg was installed on your computer.
@@ -6,7 +33,7 @@
 2. Create an Anaconda environment specifically for development
 
 - We will make a unique development environment named `coastseg_dev` with python 3.9
-- we wan this environment to be separate from the original coastseg environment because extra dependencies no in the original coastseg environment will be installed.
+- we want this environment to be separate from the original coastseg environment because extra dependencies no in the original coastseg environment will be installed.
   <br>`conda create coastseg_dev python = 3.9`
 
 3. Activate coastseg development environment
