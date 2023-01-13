@@ -1,4 +1,3 @@
-# Contribution Guide
 Thank you for your interest in contributing to CoastSeg. This guide will walk you through the installation process, testing procedures, and best practices for contributing to CoastSeg
 
 ## Installation Guide
@@ -30,6 +29,9 @@ Click the `fork`  button located at the top right of the coastseg repository. Th
    ```
 
 ### 5. Change Directory to the CoastSeg
+- Go to the location where CoastSeg was installed on your computer.
+<br> `cd <directory where you have coastseg source code installed>`
+<br>**Example:** `cd c:\users\CoastSeg`
    ```bash
    cd CoastSeg
    ```
@@ -39,6 +41,9 @@ Click the `fork`  button located at the top right of the coastseg repository. Th
    pip install -e .
    ```
 - This command reads the required dependencies from CoastSeg's `pyproject.toml` file and installs them within your anaconda environment.
+- Make sure to run this command in the `CoastSeg` directory that contains the `pyproject.toml` file otherwise this command will fail because pip won't find the `pyproject.toml` file
+- `-e` means create an editable install of the package. This will add the files to the python path on your computer making it possible to find the sub directories of the package.See the [official documentation](https://pip-python3.readthedocs.io/en/latest/reference/pip_install.html#editable-installs).
+- `.` means use the current working directory to install
 
 ### 8. Add the official CoastSeg Repository as an Upstream Branch:
 Add the CoastSeg repository as an **upstream** branch which will allow you to push your changes to the CoastSeg when you're ready.
