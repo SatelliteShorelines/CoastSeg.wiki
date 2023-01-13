@@ -1,24 +1,14 @@
-# Installation Instructions
-
-**Looking to Contribute?**
-
-- See our contribution guide to see how to install coastseg for contributing: [contribution guide](#contribution-guide)
-
-### **Create an environment with Anaconda**
-
-In order to use Coastseg you need to install Python packages in an environment. We recommend you use [Anaconda](https://www.anaconda.com/products/distribution) to install the python packages in an environment for Coastseg.
-
-After you install Anaconda on your PC, open the Anaconda prompt or Terminal in in Mac and Linux and use the `cd` command (change directory) to go the folder where you have downloaded the Coastseg repository.
-
-Create a new environment named `coastseg` with all the required packages by entering these commands:
-
-### **Install Coastseg From PyPi** (Highly Recommended)
+## **Install Coastseg From PyPi** (Highly Recommended)
 
 ---
+In order to use Coastseg you need to install Python packages in an environment. We recommend you use [Anaconda](https://www.anaconda.com/products/distribution) to install the python packages in an environment for Coastseg.
+
+After you install Anaconda on your PC, open the Anaconda prompt or Terminal in Mac and Linux and use the `cd` command (change directory) to go the folder where you have downloaded the Coastseg repository.
 
 1. Create an Anaconda environment
 
 - We will install the CoastSeg package and its dependencies in this environment.
+
   ```bash
   conda create --name coastseg python=3.9 -y
   ```
@@ -54,7 +44,7 @@ conda install -c conda-forge jupyterlab geopandas -y
 pip install coastseg
 ```
 
-### **Install CoastSeg Locally (Without PyPi package)**
+## **Install CoastSeg from a git clone (Without PyPi package)**
 
 ---
 
@@ -72,11 +62,12 @@ pip install coastseg
   conda create --name coastseg python=3.9 -y
   ```
 
-2. Activate your conda environment
+2. Activate the Coastseg Environment
+
+- Activate the coastseg environment so that all the following commands wills install dependencies into the coastseg environment.
    ```bash
    conda activate coastseg
    ```
-
 - If you have successfully activated coastseg you should see that your terminal's command line prompt should now start with `(coastseg)`.
 
 <img src="https://user-images.githubusercontent.com/61564689/184215725-3688aedb-e804-481d-bbb6-8c33b30c4607.png" 
