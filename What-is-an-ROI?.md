@@ -38,11 +38,12 @@ The jpgs for all satellite imagery downloaded for a given ROI are in subdirector
 ```
 
 # How to Generate ROI on the Map
+![create_rois_demo](https://user-images.githubusercontent.com/61564689/213065873-753a8b8c-eda7-45a6-96fb-d81b81cb54d2.gif)
 
-Use the sliders `Small ROI Length` and `Large ROI Length`
-to control the side length of the ROI squares you want to generate. Click the button `Generate ROIs` to create a grid of overlapping ROIs on the map. You can then click each ROI on the map to indicated that satellite imagery for this ROI should be downloaded when the button `Download Imagery` is clicked.
 
-![Alt text](https://github.com/SatelliteShorelines/CoastSeg/blob/main/docs/gifs/generate_rois_and_display_area.gif)
+Enter the area of each ROI in the textboxes `Small ROI Area` and `Large ROI Area`. Click the `Generate ROIs` button to create a grid of overlapping ROIs on the map. Once the ROIs have been loaded onto the map click each ROI that you'd like to download satellite imagery for.
+The satellite imagery for each selected ROI on the map will be downloaded when the button `Download Imagery` is clicked.
+
 
 ## How to Change the Size of the ROI
 
