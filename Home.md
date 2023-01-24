@@ -6,7 +6,8 @@
 - [Helpful Guides in the Wiki](#helpful-guides-in-the-wiki)
 - [Highlights](#highlights)
 - [Quick Start](#quick-start)  
-- [Installation Instructions](#installation-instructions)  
+- [Installation Instructions](#installation-instructions)
+- [How to Use CoastSeg](how-to-use-coastSeg)
 ## Useful Links
 - [Discussion](https://github.com/SatelliteShorelines/CoastSeg/discussions)
 - [Google Colab](https://colab.research.google.com/github/2320sharon/2320sharon/blob/main/coastseg_for_google_colab.ipynb)
@@ -118,7 +119,7 @@ In order to use Coastseg you need to install Python packages in an environment. 
 ``` bash
 conda create --name coastseg python=3.9 -y
 conda activate coastseg
-conda install -c conda-forge jupyterlab geopandas -y
+conda install -c conda-forge geopandas jupyterlab -y
 pip install coastseg
 ```
 
@@ -169,18 +170,6 @@ A web browser will open, login with a gmail account and accept the terms and con
    ```bash
    jupyter lab
    ```
-
-
-**All the Installation Commands:**
-
-``` bash
-conda create --name coastseg python=3.9 -y
-conda activate coastseg
-conda install -c conda-forge jupyterlab geopandas -y
-pip install coastseg
-```
-
-
 
 Now you are ready to start using CoastSeg!
 
