@@ -3,7 +3,7 @@
 </br>
 
 ## Table of Contents 
-- [Helpful Guides in the Wiki](#helpful-guides-in-the-wiki)
+- [Helpful Guides to the Wiki](#helpful-guides-in-the-wiki)
 - [Highlights](#highlights)
 - [Quick Start](#quick-start)  
 - [Installation Instructions](#installation-instructions)
