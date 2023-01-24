@@ -95,3 +95,53 @@ black .
 3. Run `black` to format the code.
 4. Run `pytest` to test your code.
 5. Go to the official CoastSeg directory and open a pull request with your branch.
+
+### CoastSeg Directory Structure
+Coastseg has a source layout which is the recommend layout for pypi packages. This means all the source code for coastseg is located under the `src`(short for source) directory. Within the `src` directory is another directory `coastseg`, which contains the source code for coastseg. The source code is what provides all the functions that coastseg uses in notebooks located within the main `CoastSeg` directory (aka not within the `src/coastseg` directory). If you want to make any changes to the functionality of coastseg you will be changing the code within the source directory.
+
+The UI used in the two notebooks is stored within `map_UI.py` and `models_UI.py`. In these files you will find one class that creates all the buttons, widgets and even a map that coastseg uses. By separating the UI from the source code it makes it easier to make UI changes without having to change the source code. 
+
+```
+├── CoastSeg
+│   ├── src
+│   |  |_ coastseg
+│   |  |  |_ __init__.py
+│   |  |  |_bbox.py
+│   |  |  |_roi.py
+│   |  |  |_shoreline.py
+│   |  |  |_transects.py
+│   |  |  |_coastseg_map.py
+│   |  |  |_exception_handler.py
+│   |  |  |_extracted_shoreline.py
+│   |  |  |_common.py
+│   |  |  |_exceptions.py
+│   |  |  |_map_UI.py
+│   |  |  |_models_UI.py
+│   |  |  |_zoo_model.py
+│   |  |  |_coastseg_logs.py
+│   |  |  |
+│   |  |  |bounding_boxes # contains geojson files for the bounding boxes for the shorelines coastseg automatically loads on the map
+│   |  |  |downloaded_models # directory created by coastseg after a model is downloaded
+│   |  |  |shorelines # contains geojson files the shorelines coastseg automatically loads on the map
+│   |  |  |transects # contains geojson files the transects coastseg automatically loads on the map
+|
+├── docs
+|   |_config.md
+|   |_install.md # not showing them all here
+|
+├── tests # this directory contains automated tests and test data used to run tests
+|   |_ test_data # this directory contains data used by the automated tests
+|   | |_<data used to test coastseg>
+|   |_ __init__.py
+|   |   |_ conftest.py # creates objects and variables used by the rest of the tests
+|   |   |_ test_roi.py # this test file tests roi.py
+|
+|___data
+|    |_ <data downloaded here> # directory automatically created by coastseg when imagery is downloaded
+| 
+├── README.md
+├── .github
+└── .gitignore
+└── pyproject.toml
+
+```
