@@ -2,8 +2,10 @@
 Extracting the best shorelines requires understanding the nature of the coastline you want to extract shorelines from. To get the best results it is recommend to not use imagery with a lot of bad pixels (cloudy or no data pixels) and to have the setting `min_length_sl` set to a length in meters that is approximately close to the length of your reference shoreline. We also recommend experimenting with the `min_beach_area` setting to estimate the average area of beach so that only the best extracted shorelines are kept. Extracting the best shorelines take some experimentation with the various settings to get the best extracted shorelines possible.
 
 ## Important
-The CRS of the shorelines`output_epsg`
--  epsg code of spatial reference system desired for the output
+****The CRS of the extracted shorelines is stored in the setting `output_epsg`. The `extracted_shoreline_dict.json` will be in this CRS not CRS 4326. ****
+
+The CRS of the extracted shorelines is stored in the setting `output_epsg`. In order for shorelines to extracted they cannot be in the CRS 4326 or 4327, CoastSeg automatically figures out the best CRS based on where the satellite imagery was taken and uses this CRS to extract shorelines. The `extracted_shoreline_dict.json` will be in this CRS. The `extracted_shorelines.geojson` as well as the `config_gdf.geojson` will be in the CRS 4326 to make it easy to quickly visualize the extracted shorelines with geojson.io . 
+
 
 ## Settings
 
