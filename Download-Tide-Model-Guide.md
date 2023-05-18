@@ -1,0 +1,30 @@
+# PyTMD Wiki
+
+To apply tidal correction to your shorelines, you will need to download the fes 2014 model using this script from pyTMD. We will be using [[pyTMD](https://github.com/tsutterley/pyTMD)](https://github.com/tsutterley/pyTMD) to download the fes 2014 model as well as clip the model so various regions of the world so the model run faster. You will need to sign up at the website first and have a coastseg environment created in order for these steps to work.
+
+# Step 1: Sign up for the FES2014 Model
+
+1. Register for an AVISO+ account (its free)
+    1. Sign up at [https://www.aviso.altimetry.fr/en/data/data-access/registration-form.html](https://www.aviso.altimetry.fr/en/data/data-access/registration-form.html)
+    2. Make sure to select the **FES2014 / FES2012 (Oceanic Tides Heights)** model (see screenshot) when you register
+
+![image](https://github.com/Doodleverse/CoastSeg/assets/61564689/5f188ced-0f7e-4732-b065-8eb8f2d54986)
+
+
+1. Once you’ve recieved your confirmation email and verified your AVIOS+ account login in your [[AVISO account](https://www.aviso.altimetry.fr/en/my-aviso-plus.html)](https://www.aviso.altimetry.fr/en/my-aviso-plus.html)
+
+# Step 2: Activate your environment and choose a directory to store your model in
+
+- [ ]  Include a screenshot
+- [ ]  recommend a location
+
+# Step 3: Run the script
+
+This script [[aviso_fes_tides.py is from pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html)](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) you must have an AVISO account for the script to download the model, if you don’t have an account yet see step 1.
+
+Step 4: Clip the Model to extent
+
+# Step 5: Validate Everything Finished
+
+## Credits
+Thank you [DEA-Coastlines](https://github.com/GeoscienceAustrali/dea-coastlines/wiki/Setting-up-tidal-models-for-DEA-Coastlines) for making a guide on how to use pyTMD and [pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) for making a easy to use script to download the AVISO FES 2014 Model 
