@@ -1,6 +1,6 @@
 # PyTMD Wiki
 
-To apply tidal correction to your shorelines, you will need to download the fes 2014 model using this script from pyTMD. We will be using [[pyTMD](https://github.com/tsutterley/pyTMD)](https://github.com/tsutterley/pyTMD) to download the fes 2014 model as well as clip the model so various regions of the world so the model run faster. You will need to sign up at the website first and have a coastseg environment created in order for these steps to work.
+To apply tidal correction to your shorelines, you will need to download the fes 2014 model using this script from pyTMD. We will be using [pyTMD](https://github.com/tsutterley/pyTMD) to download the fes 2014 model as well as clip the model so various regions of the world so the model run faster. You will need to sign up at the website first and have a coastseg environment created in order for these steps to work.
 
 # Step 1: Sign up for the FES2014 Model
 
@@ -9,9 +9,18 @@ To apply tidal correction to your shorelines, you will need to download the fes 
     2. Make sure to select the **FES2014 / FES2012 (Oceanic Tides Heights)** model (see screenshot) when you register
 
 ![image](https://github.com/Doodleverse/CoastSeg/assets/61564689/5f188ced-0f7e-4732-b065-8eb8f2d54986)
+<br>
+2 . Once you’ve received your confirmation email and verified your AVIOS+ account login in your [AVISO account](https://www.aviso.altimetry.fr/en/my-aviso-plus.html)
+<br>
+3. After you've logged into your account select `My products` in the left side menu.
+<br>
+<img src="https://github.com/Doodleverse/CoastSeg/assets/61564689/bf5382f0-6bc0-4867-893d-c8f84a3d3760" alt="drawing" width="900" height="500"/>
+<br>
+    4. You should see `FES2014 / FES2012 (Oceanic Tides Heights)` should appear under Your current subscriptions. If you do move onto step 2.
+
+![image](https://github.com/Doodleverse/CoastSeg/assets/61564689/d5758b7c-7a4a-4f48-8b0b-244a0f8d7d7a)
 
 
-1. Once you’ve recieved your confirmation email and verified your AVIOS+ account login in your [[AVISO account](https://www.aviso.altimetry.fr/en/my-aviso-plus.html)](https://www.aviso.altimetry.fr/en/my-aviso-plus.html)
 
 # Step 2: Activate your environment and choose a directory to store your model in
 
