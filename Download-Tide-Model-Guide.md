@@ -24,16 +24,41 @@ To apply tidal correction to your shorelines, you will need to download the fes 
 
 # Step 2: Activate your environment and choose a directory to store your model in
 
+Activate the coastseg environment and go to the directory where you installed coastseg. Create a new directory called 'tide_models'. This new directory will be used to store the downloaded tide models
 - [ ]  Include a screenshot
-- [ ]  recommend a location
+- [ ]  show the commands to change directory and create a directory on windows and mac
+
+
 
 # Step 3: Run the script
 
 This script [[aviso_fes_tides.py is from pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html)](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) you must have an AVISO account for the script to download the model, if you don’t have an account yet see step 1.
 
+### You will need:
+1. Your AVISO username
+2. Your AVISO password
+3. The path to the location you want to download the model to
+4. At least 14.6  GB of space on your computer
+<br/>
+
+### Steps to run the download script
+1. Change directories to the location of the script `cd C:\Users\Sample\coastseg\tide_models`
+- replace `C:\Users\Sample\coastseg` with the location of your coastseg directory
+2. Replace the following template command with your email and the location of your coastseg directory
+`python aviso_fes_tides.py --user <AVISO EMAIL> -D C:\Users\Sample\coastseg\tide_models --load --log --tide FES2014 -G`
+3. Run the command and wait for the download to finish. See a sample command below
+```
+python aviso_fes_tides.py --user sample@gmail.com -D C:\Users\Sample\coastseg\tide_models --load --log --tide FES2014 -G
+````
+## Running into Problems?
+1. Your account may not be verified yet, which means you can't download the model
+2. Occasionally the AVISO server goes down. Wait a few hours and try again and see if its working.
+
+
 Step 4: Clip the Model to extent
+- [ ]  show script to run
 
 # Step 5: Validate Everything Finished
-
+- [ ]  show the file structure for the tide models
 ## Credits
 Thank you [DEA-Coastlines](https://github.com/GeoscienceAustrali/dea-coastlines/wiki/Setting-up-tidal-models-for-DEA-Coastlines) for making a guide on how to use pyTMD and [pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) for making a easy to use script to download the AVISO FES 2014 Model 
