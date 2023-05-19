@@ -50,12 +50,15 @@ This script [[aviso_fes_tides.py is from pyTMD](https://pytmd.readthedocs.io/en/
 ```
 python aviso_fes_tides.py --user sample@gmail.com -D C:\Users\Sample\coastseg\tide_models --load --log --tide FES2014 -G
 ````
+- When you run this command you will be prompted to enter your AVISO password
+![image](https://github.com/Doodleverse/CoastSeg/assets/61564689/70c9306a-853c-45d5-8957-fd214c1c7ffd)
+
 ## Running into Problems?
 1. Your account may not be verified yet, which means you can't download the model
 2. Occasionally the AVISO server goes down. Wait a few hours and try again and see if its working.
 
 
-Step 4: Clip the Model to extent
+# Step 4: Clip the Model to extent
 - [ ]  show script to run
 
 # Step 5: Validate Everything Finished
