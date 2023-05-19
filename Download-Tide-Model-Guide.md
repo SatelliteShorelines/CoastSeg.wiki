@@ -25,9 +25,12 @@ To apply tidal correction to your shorelines, you will need to download the fes 
 # Step 2: Activate your environment and choose a directory to store your model in
 
 Activate the coastseg environment and go to the directory where you installed coastseg. Create a new directory called 'tide_models'. This new directory will be used to store the downloaded tide models
+```
+cd <location of your coastseg directory>
+mkdir tides_model
+cd scripts
+```
 - [ ]  Include a screenshot
-- [ ]  show the commands to change directory and create a directory on windows and mac
-
 
 
 # Step 3: Run the script
