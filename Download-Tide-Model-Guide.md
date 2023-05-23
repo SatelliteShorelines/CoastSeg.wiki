@@ -35,6 +35,10 @@ cd scripts
 
 # Step 3: Run the script
 
+## ⚠️ Before you begin
+Due to the large size of the fes2014 model you will need at least 14GB of space. Additionally the process of downloading and the preparing the model for coastseg takes roughly 3 - 4 hours. Fortunately, you will only need to do this once.
+
+
 This script [[aviso_fes_tides.py is from pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html)](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) you must have an AVISO account for the script to download the model, if you don’t have an account yet see step 1.
 
 ### You will need:
