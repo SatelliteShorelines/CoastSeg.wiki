@@ -23,7 +23,7 @@ This setting is the distance in meters defining a buffer around cloudy pixels wh
 
 - **Decrease the 'dist_clouds' value**: If you find that the shoreline extraction is too conservative around clouds and you believe it's missing parts of the shoreline, you could decrease 'dist_clouds'. However, be careful as this may increase the risk of cloud shadows affecting the shoreline extraction.
 
-![Max](https://github.com/Doodleverse/CoastSeg/assets/61564689/9fe35a16-72b1-4414-bf1a-82898d103fba)
+![dist_clouds example](https://github.com/Doodleverse/CoastSeg/assets/61564689/9fe35a16-72b1-4414-bf1a-82898d103fba)
 
 #### `min_beach_area`
 The 'min_beach_area' is minimum area (in meters²) for an object to be labelled as a shoreline. It is used to filter out small objects that aren't large enough to be classified as a shoreline. This function works by removing all connected components (groups of neighboring pixels of the same value) in the image that have fewer than 'min_beach_area' pixels, resulting in a image where only larger shorelines remain.
@@ -45,6 +45,7 @@ The `max_dist_ref` parameter is used to create a buffer measured in meters aroun
 The optimal value for 'max_dist_ref' can vary significantly depending on the specific imagery, environmental conditions, and the nature of the shoreline changes you are studying. As such, it might require some trial and error to find the best value.
 
 
+![max_dist_ref example](https://github.com/Doodleverse/CoastSeg/assets/61564689/88e073ec-8283-4fd2-90ff-66427ecab1fb)
 
 ####  `cloud_thresh`
 The `cloud_thresh` is a percentage, ranging from 0 to 100 that is used as a threshold to filter out images with too many clouds from the satellite imagery.
