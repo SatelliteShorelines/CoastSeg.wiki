@@ -23,6 +23,8 @@ This setting is the distance in meters defining a buffer around cloudy pixels wh
 
 - **Decrease the 'dist_clouds' value**: If you find that the shoreline extraction is too conservative around clouds and you believe it's missing parts of the shoreline, you could decrease 'dist_clouds'. However, be careful as this may increase the risk of cloud shadows affecting the shoreline extraction.
 
+![Max](https://github.com/Doodleverse/CoastSeg/assets/61564689/9fe35a16-72b1-4414-bf1a-82898d103fba)
+
 #### `min_beach_area`
 The 'min_beach_area' is minimum area (in meters²) for an object to be labelled as a shoreline. It is used to filter out small objects that aren't large enough to be classified as a shoreline. This function works by removing all connected components (groups of neighboring pixels of the same value) in the image that have fewer than 'min_beach_area' pixels, resulting in a image where only larger shorelines remain.
 
@@ -32,9 +34,9 @@ The 'min_beach_area' is minimum area (in meters²) for an object to be labelled 
 
 The optimal value for 'min_beach_area' can vary significantly depending on the specific imagery and environmental conditions, so it might require some trial and error to find the best value.
 
-#### 'max_dist_ref'
+#### `max_dist_ref`
 
-The 'max_dist_ref' parameter is used to create a buffer measured in meters around the reference shoreline, where shorelines can be extracted. 
+The `max_dist_ref` parameter is used to create a buffer measured in meters around the reference shoreline, where shorelines can be extracted. 
 
 - **Increase the 'max_dist_ref' value**: If you want to extend the area considered around the reference shoreline, you can increase the 'max_dist_ref' value. This can be useful when you expect significant shoreline changes that exceed the current buffer. However, be cautious that increasing this value too much could potentially include areas that are not relevant to the shoreline analysis.
 
