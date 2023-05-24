@@ -15,6 +15,7 @@ This setting stands for the minimum length (in meters) of shoreline perimeter to
 - **Increase the 'min_length_sl' value**: If you find that the extracted shoreline includes a lot of noise or small, unwanted fragments, increasing 'min_length_sl' can help filter out these small, irrelevant contours. However, be careful not to increase it too much, as you might risk ignoring smaller but significant features of the shoreline.
 
 - **Decrease the 'min_length_sl' value**: If you find that the shoreline extraction is missing small but important details of the shoreline, you might want to decrease this value. This will make the filtering less aggressive and include smaller contours in the output.
+![coastseg settings](https://github.com/Doodleverse/CoastSeg/assets/61564689/3b3f65f6-1983-4b88-b69e-273ae3de9b74)
 
 #### `dist_clouds`
 This setting is the distance in meters defining a buffer around cloudy pixels where the shoreline cannot be mapped. Clouds and their shadows can interfere with shoreline detection, so this parameter helps to avoid false detections near clouds.
