@@ -34,6 +34,7 @@ The 'min_beach_area' is minimum area (in meters²) for an object to be labelled 
 - **Decrease the 'min_beach_area' value**: If you find that the extracted shoreline is missing small but important details of the beach, you might want to decrease this value. This will make the filtering less aggressive and include smaller objects in the output.
 
 The optimal value for 'min_beach_area' can vary significantly depending on the specific imagery and environmental conditions, so it might require some trial and error to find the best value.
+![min_beach_area](https://github.com/Doodleverse/CoastSeg/assets/61564689/c0f00f29-f7a7-4ae1-88ca-01e4c16b3e49)
 
 #### `max_dist_ref`
 
