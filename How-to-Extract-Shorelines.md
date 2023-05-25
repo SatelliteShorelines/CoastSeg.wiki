@@ -2,59 +2,34 @@
 
 Extracted shorelines are the shoreline vectors derived from satellite imagery using an image segmentation model. This model identifies land-water boundaries and creates shoreline vectors along these boundaries. However since satellite imagery can have clouds, no data pixels or no shoreline at all present Coastseg uses settings to filter images that shoreline vectors cannot be derived from.
 
-In CoastSeg each extracted shoreline is associated with an Region of Interest(ROI) from which it came from. An ROI is just an area of the world that CoastSeg has satellite imagery of. In each image CoastSeg may or may not be able to identify and extract a shoreline depending on if clouds were covering the shoreline, no data pixels covered the shoreline, and various other factors. If CoastSeg is able to extract shorelines, then those extracted shorelines are saved to the ROI. By saving the extracted shorelines to the ROI we are able to tell which set of imagery the extracted shorelines came from.
+
+[1.How to Extract Shorelines From Your Imagery](#how-to-extract-shorelines-from-your-imagery)
+
+[2.Settings Explained](#settings-explained)
 
 
+# How to Extract Shorelines From Your Imagery
 
-# Troubleshooting Your Extracted Shorelines
-## Why does the extracted shoreline look weird?
-
-Sometimes the model fails to correctly identify shorelines in the imagery due to a variety of reason such as excessive cloud cover, too many no data pixels or the model misclassifying land and water.
-
-If you are using the coastsat model to identify shorelines and by looking at the imagery you are able to tell the model is misclassifying land and water, then try changing the `sand color` parameter in the settings to `dark` or `light` depending on the sand color.
-
-### Zig Zag Shorelines
-  
-If you have a two sets of shorelines in your image, such as one along the ocean facing side and one along the land facing side, then the shoreline might zig zag along the two to connect them. You should try changing the settings [max_ref_distance] i think this is what its called to a lower value so that the other shoreline is not in the area the model can consider for the shorelines. [draw picture to show what it does]
-
-[show example image]
-
-## Why did isn't there an Extracted Shoreline?
-
-1. Sometimes shorelines will not be able to be extracted from any of the imagery downloaded for the ROI on the map due to image quality issues such as excessive cloud cover or too many 'no data'(black) pixels in the downloaded imagery. When this is the case the extracted shoreline will not appear on the map.
-   The message `The ROI id does not have a shoreline to extract. ` will print when this happens
-
-## How to Extract Shorelines From Your Imagery
-
-See the extracted shorelines for the ROIs selected on the map by first selecting your ROIs, downloading their data from GEE and then clicking extract shorelines.
-
-1. Click the ROIs to extract shorelines from on the map
+1. Click the ROIs to extract shorelines from on the map or load ROIs from a previous session
 2. Download the ROIs data from GEE or already have it downloaded.
 3. Click the button `extract shorelines`
 4. You should see extracted shorelines appear within some of your ROIs.
-5. If this works you can compute the time-series of shoreline change along shore-normal transects by clicking the `Compute Transects` Button.
 
 ![Alt text](https://github.com/SatelliteShorelines/CoastSeg/blob/main/docs/gifs/extract_shorelines_and_transects.gif)
 
-# Settings
+# Important Note on the CRS of the Extracted Shorelines
+## ⚠️Important Please Read!⚠️
 
-Use the settings drop down to modify the settings used by CoastSeg to download ROIs, extract shorelines and compute transect and shoreline intersections.
+The CRS of the extracted shorelines is stored in the setting `output_epsg` (located in the `config.json` file) . To extract shorelines the reference shoreline cannot be in `4326` or `4327` geographical coordinate system which uses latitude and longitude shorelines, CoastSeg automatically converts the CRS to the most accurate CRS based on where the bounding box is drawn on the map and uses this CRS to extract shorelines. The `extracted_shoreline_dict.json` will be in this new projected CRS. The `extracted_shorelines.geojson` as well as the `config_gdf.geojson` will be in the CRS 4326 to make it easy to quickly visualize the extracted shorelines with geojson.io .
+
+**TLDR**
+1. **The CRS of the extracted shorelines is stored in the setting `output_epsg` which is found in the `config.json` file. The `extracted_shoreline_dict.json` will be in this new projected CRS _not CRS 4326_!**
+
+2. **The `extracted_shorelines.geojson` will be in CRS `4326`, but the extracted shoreline vectors in `extracted_shoreline_dict.json` will be in a new projected CRS**
+
+# Settings Explained
 
 ![Settings Demo](https://github.com/SatelliteShorelines/CoastSeg/blob/main/docs/gifs/settings_demo.gif)
-
-
-
-
-## Important Please Read!
-****The CRS of the extracted shorelines is stored in the setting `output_epsg` which is found in the `config.json` file. The `extracted_shoreline_dict.json` will be in this CRS not CRS 4326 like the rest of the features stored in geojson files ****
-
-- All outputted `.geojson` files will be in CRS `4326` as this is the CRS used to load features onto CoastSeg's map.
-
-The CRS of the extracted shorelines is stored in the setting `output_epsg` (located in the `config.json` file) . To extract shorelines the reference shoreline cannot be in `4326` or `4327` geographical coordinate system which uses latitude and longitude shorelines, CoastSeg automatically convert the CRS to the most accurate CRS based on where the bounding box is drawn on the map and uses this CRS to extract shorelines. The `extracted_shoreline_dict.json` will be in this CRS. The `extracted_shorelines.geojson` as well as the `config_gdf.geojson` will be in the CRS 4326 to make it easy to quickly visualize the extracted shorelines with geojson.io .
-
-
-## Settings
-
  
 #### `min_length_sl`
 This setting stands for the minimum length of shoreline(in meters). This setting is used to filter out smaller features that do not represent the actual shoreline. These could be due to noise or artifacts in the image. 
@@ -117,29 +92,13 @@ Finding the optimal value for 'percent_no_data' can be a balancing act between f
 ![percent_no_data](https://github.com/Doodleverse/CoastSeg/assets/61564689/e4675b77-54b7-4c9e-95a2-67f2061f90ea)
 
 
-## CoastSat Extract Shoreline Settings
+## CoastSat(SDS_coastsat_classifer only) Extract Shoreline Settings
 1. `sand_color`
 The 'sand_color' setting is used to select the best model for classifying sand. You can choose one of the following options `default` to use the default model, `dark` for grey/black sand beaches or 'bright' for white sand beaches. This setting is only used by the coastsat shoreline extraction model not the one's used by coastseg in the `unet` notebook. 
 
-Only change this parameter if you are seeing that with the default the sand pixels are not being classified as sand (in orange). If your beach has dark sand (grey/black sand beaches), you can set this parameter to dark and the classifier will be able to pick up the dark sand. On the other hand, if your beach has white sand and the default classifier is not picking it up, switch this parameter to bright. The latest classifier contains all the training data and can pick up sand in most environments (but not as accurately). At this stage the different classifiers are only available for Landsat images (soon for Sentinel-2 as well).
+Only change the `sand_color` parameter if you are seeing that with the default the sand pixels are not being classified as sand (in orange). If your beach has dark sand (grey/black sand beaches), you can set this parameter to dark and the classifier will be able to pick up the dark sand. On the other hand, if your beach has white sand and the default classifier is not picking it up, switch this parameter to bright. The latest classifier contains all the training data and can pick up sand in most environments (but not as accurately). At this stage the different classifiers are only available for Landsat images (soon for Sentinel-2 as well).
 
 
-
-`min_beach_area`: minimum allowable object area (in metres^2) for the class 'sand'. During the image classification, some features (for example, building roofs) may be incorrectly labelled as sand. To correct this, all the objects classified as sand containing less than a certain number of connected pixels are removed from the sand class. The default value is 4500 m^2, which corresponds to 20 connected pixels of 15 m^2. If you are looking at a very small beach (<20 connected pixels on the images), try decreasing the value of this parameter.
-
-`min_length_sl`: minimum length (in metres) of shoreline perimeter to be valid. This can be used to discard small features that are detected but do not correspond to the actual shoreline. The default value is 500 m. If the shoreline that you are trying to map is shorter than 500 m, decrease the value of this parameter.
-
-
-`along_dist`: defines the along-shore distance around the transect over which shoreline points are selected to compute the intersection. The default value is 25 m, which means that the intersection is computed as the median of the points located within 25 m of the transect (50 m alongshore-median). This helps to smooth out localized water levels in the swash zone.
-
-## Settings Controlled Automatically by CoastSeg
----
-
-`sitename`: name of the site (this is the name of the subfolder where the images and other accompanying files will be stored)
-
-`filepath`: filepath to the directory where the data will be stored
-
-`polygon`: the coordinates of the region of interest (longitude/latitude pairs in WGS84)
 
 ## Credits
 Thank you to the amazing developer @kvos of CoastSat for defining these parameters.
