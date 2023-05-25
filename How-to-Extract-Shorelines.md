@@ -57,7 +57,7 @@ The CRS of the extracted shorelines is stored in the setting `output_epsg` (loca
 
  
 #### `min_length_sl`
-This setting stands for the minimum length of shoreline(in meters). This setting is used to filter out smaller contours that do not represent the shoreline. These could be due to noise or artifacts in the image. 
+This setting stands for the minimum length of shoreline(in meters). This setting is used to filter out smaller features that do not represent the actual shoreline. These could be due to noise or artifacts in the image. 
 
 - **Increase the 'min_length_sl' value**: If you find that the extracted shoreline includes a lot of noise or small, unwanted fragments, increasing 'min_length_sl' can help filter out these small, irrelevant contours. However, be careful not to increase it too much, as you might risk ignoring smaller but significant features of the shoreline. In the example image below if you wanted to remove shoreline '2' you would increase the value of 'min_length_sl'.
 
@@ -74,7 +74,9 @@ This setting is the distance in meters defining a buffer around cloudy pixels wh
 ![dist_clouds example](https://github.com/Doodleverse/CoastSeg/assets/61564689/9fe35a16-72b1-4414-bf1a-82898d103fba)
 
 #### `min_beach_area`
-The 'min_beach_area' is minimum area (in meters²) for an object to be labelled as a shoreline. It is used to filter out small objects that aren't large enough to be classified as a shoreline. It works by removing groups of neighboring pixels of the same type in the image that have fewer than 'min_beach_area' pixels, resulting in a image where only larger shorelines remain.
+The 'min_beach_area' is minimum area of land (in meters²) for an object to be labelled as a shoreline. It is used to filter out small objects that aren't large enough to be classified as a shoreline. It works by removing groups of neighboring pixels of the same type in the image that have fewer than 'min_beach_area' pixels, resulting in a image where only larger shorelines remain.
+
+During the image classification, some features (for example, building roofs) may be incorrectly labelled as sand. To correct this, all the objects classified as sand containing less than a certain number of connected pixels are removed from the sand class. The default value is 4500 m^2, which corresponds to 20 connected pixels of 15 m^2. If you are looking at a very small beach (<20 connected pixels on the images), try decreasing the value of this parameter.
 
 - **Increase the `min_beach_area` value**: If you find that the image of the beach includes a lot of small, irrelevant fragments (noise or artifacts), you can increase the 'min_beach_area'. This will help filter out these smaller objects. However, be careful not to increase it too much, as you might risk ignoring smaller but significant features of the beach. In the example, you can see some clouds got misclassified as land, if you increase the `min_beach_area` value, this would remove the shorelines around these regions.
 
@@ -117,7 +119,9 @@ Finding the optimal value for 'percent_no_data' can be a balancing act between f
 
 ## CoastSat Extract Shoreline Settings
 1. `sand_color`
-The 'sand_color' setting is used to select the best model for classifying sand. You can choose one of the following options `default` to use the default model, `dark` for grey/black sand beaches or 'bright' for white sand beaches. This setting is only used by the coastsat shoreline extraction model not the one's used by coastseg in the `unet` notebook.
+The 'sand_color' setting is used to select the best model for classifying sand. You can choose one of the following options `default` to use the default model, `dark` for grey/black sand beaches or 'bright' for white sand beaches. This setting is only used by the coastsat shoreline extraction model not the one's used by coastseg in the `unet` notebook. 
+
+Only change this parameter if you are seeing that with the default the sand pixels are not being classified as sand (in orange). If your beach has dark sand (grey/black sand beaches), you can set this parameter to dark and the classifier will be able to pick up the dark sand. On the other hand, if your beach has white sand and the default classifier is not picking it up, switch this parameter to bright. The latest classifier contains all the training data and can pick up sand in most environments (but not as accurately). At this stage the different classifiers are only available for Landsat images (soon for Sentinel-2 as well).
 
 
 
@@ -125,10 +129,6 @@ The 'sand_color' setting is used to select the best model for classifying sand. 
 
 `min_length_sl`: minimum length (in metres) of shoreline perimeter to be valid. This can be used to discard small features that are detected but do not correspond to the actual shoreline. The default value is 500 m. If the shoreline that you are trying to map is shorter than 500 m, decrease the value of this parameter.
 
-
-`sand_color`: this parameter can take 3 values: default, latest, dark or bright. Only change this parameter if you are seing that with the default the sand pixels are not being classified as sand (in orange). If your beach has dark sand (grey/black sand beaches), you can set this parameter to dark and the classifier will be able to pick up the dark sand. On the other hand, if your beach has white sand and the default classifier is not picking it up, switch this parameter to bright. The latest classifier contains all the training data and can pick up sand in most environments (but not as accurately). At this stage the different classifiers are only available for Landsat images (soon for Sentinel-2 as well).
-
-`pan_off`: by default Landsat 7, 8 and 9 images are pan-sharpened using the panchromatic band and a PCA algorithm. If for any reason you prefer not to pan-sharpen the Landsat images, switch it off by setting pan_off to True
 
 `along_dist`: defines the along-shore distance around the transect over which shoreline points are selected to compute the intersection. The default value is 25 m, which means that the intersection is computed as the median of the points located within 25 m of the transect (50 m alongshore-median). This helps to smooth out localized water levels in the swash zone.
 
