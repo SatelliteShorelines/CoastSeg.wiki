@@ -3,9 +3,12 @@
 Extracted shorelines are the shoreline vectors derived from satellite imagery using an image segmentation model. This model identifies land-water boundaries and creates shoreline vectors along these boundaries. However since satellite imagery can have clouds, no data pixels or no shoreline at all present Coastseg uses settings to filter images that shoreline vectors cannot be derived from.
 
 
-[1.How to Extract Shorelines From Your Imagery](#how-to-extract-shorelines-from-your-imagery)
+[1. How to Extract Shorelines From Your Imagery](#how-to-extract-shorelines-from-your-imagery)
 
-[2.Settings Explained](#settings-explained)
+[2. Important Note on the CRS of the Extracted Shorelines](#important-note-on-the-crs-of-the-extracted-shorelines)
+
+[3. Settings Explained](#settings-explained)
+
 
 
 # How to Extract Shorelines From Your Imagery
