@@ -10,7 +10,7 @@ The CRS of the extracted shorelines is stored in the setting `output_epsg`. In o
 ## Settings
 
 #### `min_length_sl`
-This setting stands for the minimum length (in meters) of shoreline perimeter to be kept. This parameter is used to filter out smaller contours that do not represent the shoreline. These could be due to noise or artifacts in the image. 
+This setting stands for the minimum length of shoreline(in meters). This setting is used to filter out smaller contours that do not represent the shoreline. These could be due to noise or artifacts in the image. 
 
 - **Increase the 'min_length_sl' value**: If you find that the extracted shoreline includes a lot of noise or small, unwanted fragments, increasing 'min_length_sl' can help filter out these small, irrelevant contours. However, be careful not to increase it too much, as you might risk ignoring smaller but significant features of the shoreline.
 
