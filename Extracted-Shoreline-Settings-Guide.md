@@ -65,6 +65,7 @@ The 'percent_no_data' parameter is used as a threshold to filter out bad pixels 
 - **Decrease the 'percent_no_data' value**: If you believe that the filtering is too aggressive and potentially useful data is being discarded, you could decrease the 'percent_no_data' value. This will make the filtering less aggressive and allow more pixels to be included in the analysis. However, be careful as this could mean including more bad pixels, such as those from cloud cover or missing data, which could impact the accuracy of your results.
 
 Finding the optimal value for 'percent_no_data' can be a balancing act between filtering out as many bad pixels as possible while retaining the good ones. The optimal value can vary significantly depending on the specific imagery and environmental conditions, so it might require some trial and error to find the best value.
+![percent_no_data](https://github.com/Doodleverse/CoastSeg/assets/61564689/e4675b77-54b7-4c9e-95a2-67f2061f90ea)
 
 
 ## CoastSat Extract Shoreline Settings
