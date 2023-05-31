@@ -55,4 +55,57 @@ This will update your local copy of `coastseg` with the latest changes from the 
 > **Note:** If you have made local changes that you haven't committed yet, `git pull` may result in a merge conflict. To avoid this, commit your changes before running `git pull`, or stash your changes with `git stash` and then apply them again after the pull with `git stash pop`.
 
 
-## Advanced Git Clone Steps (Coming soon)
+# Additional Steps for certain Windows 10 Users
+
+The following steps are additional guidelines specific to certain Windows 10 users.
+
+> **Note:** SSL certificates are stored in `C:\SoftwareSupport`. The files are `cacert_usgs.pem` and `DOIRootCA2.cer`.
+
+## Step 1: 
+
+Update GitBash's configuration to point to the SSL certificate. The `.gitconfig` file is usually found at `C:\Users\user_name/.gitconfig`.
+
+```bash
+git config --global http.sslCAInfo C:\SoftwareSupport\DOIRootCA2.cer
+```
+> By running this command, you are instructing Git to use the specified SSL CA file (DOIRootCA2.cer) for HTTPS connections, which can be helpful if you are working in an environment that requires a specific CA certificate for secure communication with remote Git repositories.
+## Step 2: 
+
+Clone the CoastSeg repository. Run the following command:
+```bash
+git clone --depth 1 https://github.com/Doodleverse/CoastSeg 
+
+```
+Should look something like:
+```
+[user]
+name = firstname Lastname
+email = flastname@youremail.gov
+[core]
+autocrlf = true
+[credential "helperselector"]
+selected = <no helper>
+[http]
+sslCAInfo = C:\SoftwareSupport\DOIRootCA2.cer
+```
+## Step 3: 
+Install 64-bit MiniConda with Python 3.10 from [here](https://docs.conda.io/en/latest/miniconda.html).
+## Step 4: 
+Edit the pip.ini file located at C:\ProgramData\pip/pip.ini to include:
+```bash
+[global] 
+cert = C:\SoftwareSupport\DOIRootCA2.cer
+
+```
+## Step 5:
+Edit the .condarc file located at C:\ProgramData\Anaconda3/.condarc to include:
+```bash
+ssl_verify: C:\SoftwareSupport\DOIRootCA2.cer
+```
+## Step 6:
+For additional SSL configuration, refer to this [Stack Overflow post](https://stackoverflow.com/questions/50125472/issues-with-installing-python-libraries-on-windows-condahttperror-http-000-co).
+
+Copy these files from `C:\ProgramData\Anaconda3\Library\bin` to `C:\ProgramData\Anaconda3\DLLs`:
+
+1. `libcrypto-1_1-x64.dll`
+2. `libssl-1_1-x64.dll`
