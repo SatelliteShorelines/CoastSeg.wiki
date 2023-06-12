@@ -2,12 +2,6 @@
 ![official_coastseg_logo](https://user-images.githubusercontent.com/61564689/212394936-263ec9fc-fb82-45b8-bc79-bc57dafdae73.gif)
 </br>
 
-## Table of Contents 
-- [Helpful Guides to the Wiki](#helpful-guides-in-the-wiki)
-- [Highlights](#highlights)
-- [Quick Start](#quick-start)  
-- [Installation Instructions](#installation-instructions)
-- [How to Use CoastSeg](how-to-use-coastSeg)
 ## Useful Links
 - [Discussion](https://github.com/SatelliteShorelines/CoastSeg/discussions)
 - [Contribution Guide](https://github.com/SatelliteShorelines/CoastSeg/wiki/Contribution-Guide)
