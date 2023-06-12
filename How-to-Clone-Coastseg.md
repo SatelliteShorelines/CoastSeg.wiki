@@ -13,12 +13,20 @@ Follow these steps to clone the git repository:
     ```
 
 3. **Run the `git clone` command with the `--depth` flag set to `1`**.<br>
-   This command will create a local copy of the repository with only the latest commit in the history.
+   This command will create a local copy of the repository with only the latest commit in the history. The code will be downloaded into a subdirectory named 'CoastSeg' in the directory you selected in step 2.
     ```bash
     git clone --depth 1 https://github.com/Doodleverse/CoastSeg.git
     ```
 
 > **Note**: Cloning a repository with `--depth 1` fetches only the latest commit for each branch. Therefore, you won't be able to see the entire commit history. However, this can save time and disk space when you are only interested in the current state of a repository.
+
+4. **Change to the 'CoastSeg' directory**
+
+    ```bash
+    cd CoastSeg
+    ```
+
+ You're done! You now have coastseg on your computer.
 
 # Pulling the Latest Version of `coastseg` Repository
 
@@ -28,10 +36,10 @@ Follow these steps to pull the latest version:
 
 1. **Open your terminal**
 
-2. **Navigate to your local `coastseg` directory**
+2. **Navigate to your local 'CoastSeg' directory**
 
     ```bash
-    cd /path/to/your/coastseg
+    cd /path/to/your/CoastSeg
     ```
 
 3. **Ensure you're on the correct branch (usually `main`)**
