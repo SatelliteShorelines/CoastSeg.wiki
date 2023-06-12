@@ -10,7 +10,6 @@
 - [How to Use CoastSeg](how-to-use-coastSeg)
 ## Useful Links
 - [Discussion](https://github.com/SatelliteShorelines/CoastSeg/discussions)
-- [Google Colab](https://colab.research.google.com/github/2320sharon/2320sharon/blob/main/coastseg_for_google_colab.ipynb)
 - [Contribution Guide](https://github.com/SatelliteShorelines/CoastSeg/wiki/Contribution-Guide)
 
 ## What is CoastSeg?
@@ -40,82 +39,7 @@ The hope is to provide a standardized workflow that does not involve external pr
 2. CoastSeg will facilitate the application of [Segmentation Zoo](https://github.com/Doodleverse/segmentation_zoo) models for deep-learning-based image segmentation on geospatial imagery with a web mapping interface. Our hope is that the use of deep learning models would facilitate custom mapping of coastal features beyond the current scope of [CoastSat](https://github.com/kvos/CoastSat).
 
 3. CoastSeg will eventually facilitate custom image segmentation and mapping, by helping implement models that you have trained using [Segmentation Gym](https://github.com/Doodleverse/segmentation_gym) and [Doodler](https://github.com/Doodleverse/dash_doodler) models
-    
-
-## Helpful Guides in the Wiki
----
-
-### How to use the Map
-See https://github.com/SatelliteShorelines/CoastSeg/wiki/How-to-Use-the-Map
-
-### How to Use the Settings
-See https://github.com/SatelliteShorelines/CoastSeg/wiki/Settings
-
-### What is an ROI (Region of Interest)?
-See https://github.com/SatelliteShorelines/CoastSeg/wiki/What-is-an-ROI%3F
-
-### How to Extract Shorelines
-See https://github.com/SatelliteShorelines/CoastSeg/wiki/How-to-Extract-Shorelines
-
-### How to Save and Load the Map State from Config Files
-See https://github.com/SatelliteShorelines/CoastSeg/wiki/How-to-Use-Config-Files
-
-### How to Extract Transects Cross Distances for Extracted Shorelines
-See https://github.com/SatelliteShorelines/CoastSeg/wiki/How-to-Calculate-Transect-Cross-Distance-for-Extracted-Shorelines
-
-## Quick Start
-To get started with CoastSeg open this [google colab](https://colab.research.google.com/github/2320sharon/2320sharon/blob/main/coastseg_for_google_colab.ipynb) which will open a jupyter notebook online. The notebook will walk you through connecting to Google Earth Engine, connecting to your google drive so you can save your downloaded images, and using the map dashboard to download satellite imagery.
-
-Alternatively, if you want to get started on your local computer follow the installation instructions, activate the `coastseg` environment, then change to the `CoastSeg` directory `cd coastseg`. Run one of the following notebooks with `jupyter lab` to get started using coastseg. 
-
-**Notebook to Download Satellite Imagery** 
-```bash
-jupyter lab SDS_coastsat_classifier.ipynb
-```
-
-**Notebook to Run Image Segmentation Models**
-```bash
-jupyter lab SDS_unet_classifier.ipynb
-```
-
-# How to Use CoastSeg
-
-1. Sign up to use Google Earth Engine Python API
-
-First, you need to request access to Google Earth Engine at https://signup.earthengine.google.com/. It takes about 1 day for Google to approve requests.
-
-2. Authenticate with earthengine
-
-Once your request has been approved, with the `coastseg` environment activated, run the following command on the Anaconda Prompt(or terminal) to link your environment to the GEE server:
-``` bash
-earthengine authenticate
-```
-A web browser will open, login with a gmail account and accept the terms and conditions. Then copy the authorization code into the Anaconda terminal. In the latest version of the earthengine-api, the authentication is done with gcloud. If an error is raised about gcloud missing, go to https://cloud.google.com/sdk/docs/install and install gcloud. After you have installed it, close the Anaconda Prompt and restart it, then activate the environment before running earthengine authenticate again. 
-
-
-3. Activate your conda environment
-
-   ```bash
-   conda activate coastseg
-   ```
-
-- If you have successfully activated coastseg you should see that your terminal's command line prompt should now start with `(coastseg)`.
-
-<img src="https://user-images.githubusercontent.com/61564689/184215725-3688aedb-e804-481d-bbb6-8c33b30c4607.png" 
-     alt="coastseg activated in anaconda prompt" width="350" height="150">
-
-4. Install the CoastSeg from PyPi
-   ```bash
-   cd <location you downloaded coastseg>
-   ex: cd C:\1_repos\CoastSeg
-   ```
-5. Launch Jupyter Lab
-- make you run this command in the coastseg directory so you can choose a notebook to use.
-   ```bash
-   jupyter lab
-   ```
-
-Now you are ready to start using CoastSeg!
+ 
 
 
 
