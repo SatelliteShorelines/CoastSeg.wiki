@@ -35,6 +35,7 @@ The CoastSeg team has decided to split the CoastSeg development plan into 2 phas
    - Sentinel 10m
 * Global Tide Integration (under development)
    - CoastSeg will soon provide users with the ability to provide automatic tidal corrections by integrating the pyTMD model
+   -  estimate tide for each transect and timestamped image and apply the horizontal correction to each waterline (defined as the location of the waters edge) to convert to a shoreline (where the beach intersects mean sea level, obtained by tidal correction)
 
 ### Version 2 ( Under Development)
 * Faster Shoreline Extraction 
@@ -60,34 +61,3 @@ The CoastSeg team has decided to split the CoastSeg development plan into 2 phas
 * Docker container
 * New Frontend?
    - Goal to move away from jupyter potentially for better performance and hosting
-
-
-
-
-
-### :waxing_crescent_moon: Module 2: image quality control (QC)
-
-Satellite imagery is subject to various sources of noise, and cloud masking is not always optimal. Therefore some manual weeding of data is often necessary. This module will therefore facilitate image QC. At first, it will be a semi-automated tool. In time, we hope it could be a fully automated tool, using Machine Learning to flag good (usable) and bad (unusable) imagery.
-
-In the initial manual version, the program will load each image one-by-one and the user decides to keep or discard the image. This app should keep track of the images that are labeled good and bad, so we can train automated processes to do this QC for us. This should be only for the preprocessed jpeg imagery, not the tiff imagery. This could be useful for a many other applications outside of CoastSeg.
-
-### :first_quarter_moon: Module 3: image segmentation using pre-trained models for shoreline detection
-
-This module is just a graphical interface for applying existing deep learning models to imagery for the purposes of shoreline detection
-
-1. User selects a pre-trained segmentation model from [Segmentation Zoo](https://github.com/Doodleverse/segmentation_zoo) using a dropdown menu
-2. User calls [Segmentation Gym](https://github.com/Doodleverse/segmentation_gym) functionality to merge data bands (if necessary) and create npz format inputs for the segmentation model
-3. User applies model to all filtered imagery (see QC module above)
-4. Optionally, user interactively refines segmentation by selecting different or more models to ensemble until they are satisfied with the result
-5. Outputs could replace the segmentation outputs of coastsat, or they could be cleverly combined as an ensemble prediction
-6. create cloud-optimized geotiffs (COGs) of the label images (model outputs)
-
-### :waxing_gibbous_moon: Module 4: Satellite-derived Shorelines
-
-This module is just a graphical interface for existing CoastSat functionality, with some additional options for loading pre-made transects or interactively re-defining transects
-
-1. Load transects for the ROIs in a session, or allow the user to draw/redraw transects interactively through the browser
-2. Use CoastSat functionality to extract shorelines from transects
-3. Apply CoastSat tidal corretions using the FES global tide model: estimate tide for each transect and timestamped image and apply the horizontal correction to each waterline (defined as the location of the waters edge) to convert to a shoreline (where the beach intersects mean sea level, obtained by tidal correction)
-4. Apply CoastSat.slope to compute slopes and refine shoreline estimates
-5. CoastSeg might also be used to interactively remove bad shoreline estimates
