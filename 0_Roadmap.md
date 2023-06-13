@@ -8,20 +8,37 @@ In a nutshell, CoastSeg will provide an alternative workflow in a web browser th
 
 ![](https://user-images.githubusercontent.com/3596509/153467309-1583e449-1930-462b-815b-2bd37ee68928.png)
 
-## :earth_americas: Workflow
+## :earth_americas: CoastSeg RoadMap
 
-### :new_moon: Module 1: ROI creation and image retrieval.
+The CoastSeg team has decided to split the CoastSeg development plan into 2 phases. The first phase has been building up the core functionality of coastseg and the second phase will be characterize by adding advanced functionality as well as performance enhancements.
 
-The first step is to define regions and use CoastSat functionality to obtain pre-processed imagery
+### Version 1
+* Global Reference Shorelines
+   - CoastSeg provides a database of reference shorelines that are automatically downloaded
+* Transects for the US
+   - CoastSeg provides transects for most of the US
+* Fast Batch Image Downloading
+   - CoastSeg allows users to quickly download imagery in batches for multiple sites at a time
+* Session System for saving progress
+   - CoastSeg allows users to save sessions that save their progress after downloading imagery or extracting shorelines
+   - CoastSeg's session system allows users to share sessions and downloaded data with other users
+* New Models
+   - 4 class RGB Segformer
+   - 4 class RGB Res-U-Net
+* Image Filtering
+   - CoastSeg allows users to filter out images by the percentage of black pixels in the image for shoreline extraction
+- CoastSeg allows users to filter out images by placing images into a bad directory to not use them for shoreline extraction
+* Image Filtering
+   - CoastSeg implements all the coastsat image filters for shoreline extraction including removing small objects
+* Image Sources
+   - LandSat 30m
+   - Sentinel 10m
+* Global Tide Integration (under development)
+   - CoastSeg will soon provide users with the ability to provide automatic tidal corrections by integrating the pyTMD model
 
-1. User will define a bounding box (region of interest) graphically / interactively
-2. CoastSeg will automatically create smaller ROIs with specified overlap for imagery download and image segmentation
-3. CoastSeg will provide tools for image QC, to define a subset of images for subsequent analyses
-4. CoastSat will download and preprocess imagery
 
-While we work on developing this tool, here is a movie of the current automated ROI creation process, that uses an existing global shoreline database to determine the approximate shoreline. ROIs are generated with a user-specified size and amount of overlap. ROIs are then selected for image retrieval
 
-![](https://user-images.githubusercontent.com/3596509/153467223-e6d8f055-255d-4978-a055-c66a136d0dd7.gif)
+
 
 ### :waxing_crescent_moon: Module 2: image quality control (QC)
 
@@ -49,9 +66,3 @@ This module is just a graphical interface for existing CoastSat functionality, w
 3. Apply CoastSat tidal corretions using the FES global tide model: estimate tide for each transect and timestamped image and apply the horizontal correction to each waterline (defined as the location of the waters edge) to convert to a shoreline (where the beach intersects mean sea level, obtained by tidal correction)
 4. Apply CoastSat.slope to compute slopes and refine shoreline estimates
 5. CoastSeg might also be used to interactively remove bad shoreline estimates
-
-### :full_moon: Module 5: custom image segmentation for purposes other than shoreline detection
-
-1. web-based Doodler for geospatial imagery, currently called HoloDoodler, for label creation with custom classes
-2. wrapper utilities to convert labels to geospatial formats
-3. wrapper utilities for [Segmentation Gym](https://github.com/Doodleverse/segmentation_gym) functionality to train and apply new models from scratch
