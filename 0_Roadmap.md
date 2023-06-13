@@ -36,6 +36,31 @@ The CoastSeg team has decided to split the CoastSeg development plan into 2 phas
 * Global Tide Integration (under development)
    - CoastSeg will soon provide users with the ability to provide automatic tidal corrections by integrating the pyTMD model
 
+### Version 2 ( Under Development)
+* Faster Shoreline Extraction 
+* Faster Image Segmentation
+* Faster Batch Image Downloading
+* New Models
+   - 4 class B+NIR+SWIR Segformer
+   - 4 class NDWI Segformer
+   - 4 class MNDWI Segformer
+* Image Filtering
+   - Automated : metric comparison with base image
+   - Automated : Machine Learning model Sniffer 🐕 designed to sort bad imagery out 
+- CoastSeg allows users to filter out images by placing images into a bad directory to not use them for shoreline extraction
+* More Shoreline Filter for Shoreline Extraction
+   - vertex simplification
+   - outliers based on time-average shoreline
+   - discontinuous shorelines
+* Image Sources
+   - Planet 3m
+* Super Resolution
+* Image Registration
+* Image Inpainting - Stable Diffusion
+* Docker container
+* New Frontend?
+   - Goal to move away from jupyter potentially for better performance and hosting
+
 
 
 
