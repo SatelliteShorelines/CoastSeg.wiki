@@ -117,3 +117,11 @@ Copy these files from `C:\ProgramData\Anaconda3\Library\bin` to `C:\ProgramData\
 
 1. `libcrypto-1_1-x64.dll`
 2. `libssl-1_1-x64.dll`
+
+## Encountering Errors
+If you are getting a SSL cert error similar to
+```
+fatal: unable to access '[https://github.com/Doodleverse/CoastSeg.git/':](https://github.com/Doodleverse/CoastSeg.git/%27:) SSL certificate problem: unable to get local issuer certificate
+```
+The solution is to copy the cert into `C:/SoftwareSupport `
+Check out this [Stackoverflow post](https://stackoverflow.com/questions/33699577/conda-update-fails-with-ssl-error-certificate-verify-failed)
