@@ -53,7 +53,7 @@ This script [[aviso_fes_tides.py is from pyTMD](https://pytmd.readthedocs.io/en/
 ```
 pip install pyTMD
 ```
-1. Change directories to the location of the script `cd C:\Users\Sample\coastseg\tide_models`
+1. Change directories to the location of the script `cd C:\Users\Sample\coastseg\scripts`
 - replace `C:\Users\Sample\coastseg` with the location of your coastseg directory
 2. Replace the following template command with your email and the location of your coastseg directory
 `python aviso_fes_tides.py --user <AVISO EMAIL> -D C:\Users\Sample\coastseg\tide_models --load --log --tide FES2014 -G`
