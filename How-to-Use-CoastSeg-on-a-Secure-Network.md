@@ -27,7 +27,8 @@ To use coastseg on a secure network you need to add the location of the certific
 
       Here is an example of the full path to a cert file.
 
-![image](https://github.com/Doodleverse/CoastSeg/assets/61564689/9f9b5b6c-5543-466d-a23c-86f016fde30c)
+![image](https://github.com/Doodleverse/CoastSeg/assets/61564689/9dbe68ec-cc9a-4cfc-92da-bb31d5ea2c40)
+
 
 
 3. That's it. You're done! 🎊 
