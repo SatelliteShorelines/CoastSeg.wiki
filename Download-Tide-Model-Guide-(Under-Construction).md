@@ -30,8 +30,7 @@ cd <location of your coastseg directory>
 mkdir tides_model
 cd scripts
 ```
-- [ ]  Include a screenshot
-
+![image](https://github.com/Doodleverse/CoastSeg/assets/61564689/abe482c6-e1d8-4d0b-adba-45ce6a0fd952)
 
 # Step 3: Run the script
 
