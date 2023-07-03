@@ -26,6 +26,38 @@ Fill the `pip.ini` file with the your information for the following fields.
     cert = C:\Users\username\Documents\DOIRootCA2.cer
 
 ```
-3. Upgrade Pip
 
-I could then run pip command without ssl warnings, e.g. pip -v list or python -m pip install --upgrade pip
+3. Make a `.condarc` file
+
+Example location : `c:\Users\me\.condarc`
+```
+channels:
+  - conda-forge
+  - defaults
+ssl_verify: C:\Users\dbuscombe\Documents\DOIRootCA2.cer
+solver: libmamba
+```
+
+4. Make a `.gitconfig` file
+Example location: `c:\Users\me\.gitconfig`
+```
+[user]
+name = ulastname-usgs
+email = ulastname@gmail.com
+[credential]
+	helper = wincred
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[http]
+	sslCAInfo = C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer
+```
+4. Test if pip is configured correctly
+
+Run pip command without ssl warnings, e.g. `pip -v list` or `python -m pip install --upgrade pip`
+
+5. Install CoastSeg with pip normally.
+
+Now that pip is working on your computer you should be able to follow the rest of the installation instructions in the readme located on coastseg's front page.
