@@ -48,6 +48,11 @@ This script [[aviso_fes_tides.py is from pyTMD](https://pytmd.readthedocs.io/en/
 <br/>
 
 ### Steps to run the download script
+
+0. TEMPORARY Until using the tide model is an official coastseg feature you will need to pip install these extra dependencies
+```
+pip install pyTMD
+```
 1. Change directories to the location of the script `cd C:\Users\Sample\coastseg\tide_models`
 - replace `C:\Users\Sample\coastseg` with the location of your coastseg directory
 2. Replace the following template command with your email and the location of your coastseg directory
