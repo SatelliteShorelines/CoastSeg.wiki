@@ -12,7 +12,18 @@ For variant 'site', will try loading 'C:\Users\username\AppData\Local\miniconda3
 ```
 2. Create the `pip.ini` file
 
-Fill the `pip.ini` file with the your information for the following fields.
+Steps to create a pip.ini file
+1. Open anaconda prompt
+2. `cd %APPDATA%`
+3. `cd pip`
+- If the pip directory doesn't exist then run
+```
+mkdir pip
+cd pip
+```
+4. `notepad pip.ini`
+- this will open notepad and click yes to create a new file
+5. Fill the `pip.ini` file with the your information for the following fields.
 
 ```
 [user]
@@ -28,6 +39,10 @@ Fill the `pip.ini` file with the your information for the following fields.
     cert = C:\Users\username\Documents\DOIRootCA2.cer
 
 ```
+6. Save the pip.ini
+7. Verify the pip.ini file was created successfully by running `DIR`. You should see it listed in directory.
+
+
 
 3. Make a `.condarc` file
 
