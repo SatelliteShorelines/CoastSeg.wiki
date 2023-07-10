@@ -1,3 +1,5 @@
+When following the examples on this page make sure to replace user first and last name with your first and last name. Also be sure to fill in your user name and email for the github, anaconda and pip.
+
 1. See where `pip.ini` file is located|
 
 If none of these files exist make a file C:\Users\username\pip\pip.ini 
