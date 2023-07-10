@@ -42,8 +42,8 @@ solver: libmamba
 Example location: `c:\Users\me\.gitconfig`
 ```
 [user]
-name = ulastname-usgs
-email = ulastname@gmail.com
+name = <your github username>
+email = <your github email>
 [credential]
 	helper = wincred
 [filter "lfs"]
