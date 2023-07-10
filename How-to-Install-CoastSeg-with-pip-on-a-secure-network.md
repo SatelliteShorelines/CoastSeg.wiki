@@ -57,7 +57,7 @@ email = <your github email>
 4. Test if pip is configured correctly
 
 Run pip command without ssl warnings, e.g. `pip -v list` or `python -m pip install --upgrade pip`
-- If this doesn't work try using the `--cert` flag along with the path to the cert file.
+- If this doesn't work try using the `--cert` flag along with the path to the cert file. This should tell you whether the cert file will let you download files on your network. If this doesn't work it might mean you don't have the correct cert file.
 ```
 pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
 
