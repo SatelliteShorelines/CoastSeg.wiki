@@ -34,7 +34,7 @@ Example location : `c:\Users\me\.condarc`
 channels:
   - conda-forge
   - defaults
-ssl_verify: C:\Users\dbuscombe\Documents\DOIRootCA2.cer
+ssl_verify: C:\Users\ulastname\Documents\DOIRootCA2.cer
 solver: libmamba
 ```
 
@@ -57,6 +57,11 @@ email = <your github email>
 4. Test if pip is configured correctly
 
 Run pip command without ssl warnings, e.g. `pip -v list` or `python -m pip install --upgrade pip`
+- If this doesn't work try using the `--cert` flag along with the path to the cert file.
+```
+pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
+
+```
 
 5. Install CoastSeg with pip normally.
 
