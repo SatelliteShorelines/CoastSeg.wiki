@@ -107,12 +107,12 @@ Each region will have the same format as region0 the full list of files is omitt
 |    |_ region0
 |    |     |_fes2014
 |    |     |       |__load_tide
-|    |     |       |       |__2n2.nc.gz
-|    |     |       |       |__eps2.nc.gz
+|    |     |       |       |__2n2.nc
+|    |     |       |       |__eps2.nc
 |    |     |       |       |__....
 |    |     |       |__ocean_tide
-|    |     |       |       |__2n2.nc.gz
-|    |     |       |       |__eps2.nc.gz
+|    |     |       |       |__2n2.nc
+|    |     |       |       |__eps2.nc
 |    |     |       |       |__....
 |    |_ region1
 |    |_ region2
