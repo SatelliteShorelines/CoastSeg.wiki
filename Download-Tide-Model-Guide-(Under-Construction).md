@@ -51,7 +51,7 @@ This script [[aviso_fes_tides.py is from pyTMD](https://pytmd.readthedocs.io/en/
 
 0. TEMPORARY Until using the tide model is an official coastseg feature you will need to pip install these extra dependencies
 ```
-pip install pyTMD
+conda install -c conda-forge pyTMD xarray
 ```
 1. Change directories to the location of the script `cd C:\Users\Sample\coastseg\scripts`
 - replace `C:\Users\Sample\coastseg` with the location of your coastseg directory
@@ -69,8 +69,19 @@ python aviso_fes_tides.py --user sample@gmail.com -D C:\Users\Sample\coastseg\ti
 2. Occasionally the AVISO server goes down. Wait a few hours and try again and see if its working.
 
 
-# Step 4: Clip the Model to extent
-- [ ]  show script to run
+# Step 4: Clip the FES2014 Model to each region
+To make the tide predictions compute faster we need to clip the model it to various regions across the planet. After we've clipped the model to each region, when we want to predict the tide at a particular latitude and longitude we first figure out which region the point lies within, then we load the tide model we clipped to that region. 
+
+- `-T or --tide_model` the full path to the directory containing the tide model downloaded in step 3
+- `-R or --regions_file` the full path to the regions geojson file. You should find this file in the `scripts` directory.
+
+```
+python clip_and_write_new_nc_files_cmd_line.py -T C:\development\doodleverse\coastseg\CoastSeg\tide_model -R C:\development\doodleverse\coastseg\CoastSeg\scripts\tide_regions_map.geojson
+````
+- Example:
+```
+python clip_and_write_new_nc_files_cmd_line.py -T C:\development\doodleverse\coastseg\CoastSeg\tide_model -R C:\development\doodleverse\coastseg\CoastSeg\tide_modeling_workflow\tide_regions_map.geojson
+````
 
 # Step 5: Validate Everything Finished
 - [ ]  show the file structure for the tide models
