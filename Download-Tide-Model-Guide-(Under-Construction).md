@@ -85,6 +85,31 @@ python clip_and_write_new_nc_files_cmd_line.py -T C:\development\doodleverse\coa
 
 # Step 5: Validate Everything Finished
 ```
+├── CoastSeg
+|
+|___scripts
+|    |_ aviso_fes_tides.py
+|    |_ clip_and_write_new_nc_files_cmd_line.py
+|    |_ tide_regions_map.geojson
+|
+|___tide_model
+|    |_ fes2014
+|    |     |_load_tide
+|    |     |       |__2n2.nc.gz
+|    |     |       |__eps2.nc.gz
+|    |     |       |__ ....
+|    |     |_ocean_tide
+|    |     |       |__2n2.nc.gz
+|    |     |       |__eps2.nc.gz
+|    |     |       |__ ....
+|    |
+|    |_ region0
+|    |_ region0
+|    |_ region0
+|    |_ region0
+|    |_ region0
+|    |_ region0
+
 
 
 ```
