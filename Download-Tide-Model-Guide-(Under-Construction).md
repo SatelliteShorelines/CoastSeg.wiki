@@ -84,6 +84,7 @@ python clip_and_write_new_nc_files_cmd_line.py -T C:\development\doodleverse\coa
 ````
 
 # Step 5: Validate Everything Finished
+Each region will have the same format as region0 the full list of files is omitted for brevity.
 ```
 ├── CoastSeg
 |
@@ -104,11 +105,25 @@ python clip_and_write_new_nc_files_cmd_line.py -T C:\development\doodleverse\coa
 |    |     |       |__ ....
 |    |
 |    |_ region0
-|    |_ region0
-|    |_ region0
-|    |_ region0
-|    |_ region0
-|    |_ region0
+|    |     |_fes2014
+|    |     |       |__load_tide
+|    |     |       |       |__2n2.nc.gz
+|    |     |       |       |__eps2.nc.gz
+|    |     |       |       |__....
+|    |     |       |__ocean_tide
+|    |     |       |       |__2n2.nc.gz
+|    |     |       |       |__eps2.nc.gz
+|    |     |       |       |__....
+|    |_ region1
+|    |_ region2
+|    |_ region3
+|    |_ region4
+|    |_ region5
+|    |_ region6
+|    |_ region7
+|    |_ region8
+|    |_ region9
+|    |_ region10
 
 
 
