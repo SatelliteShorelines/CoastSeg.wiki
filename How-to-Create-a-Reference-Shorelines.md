@@ -17,3 +17,11 @@ Option 2: geojson.io
 
 
 <img src="https://github.com/Doodleverse/CoastSeg/assets/61564689/155918d4-3ec4-4f62-9f5d-2014c67edb6a" alt="geojson.io screenshot" width="850" height="480">
+
+### Load the Reference Shoreline
+1. Move the geojson file into the coastseg folder
+2. Click the "load shoreline file" button
+3. Scroll down to the bottom and click the reference shoreline file
+4. click select to load the reference shoreline on the map
+
+![load_shoreline_file_demo](https://github.com/Doodleverse/CoastSeg/assets/61564689/3de0b48d-3b3c-4e45-a980-931a73a47298)
