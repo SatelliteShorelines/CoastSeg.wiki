@@ -1,6 +1,7 @@
 When following the examples on this page make sure to replace user first and last name with your first and last name. Also be sure to fill in your user name and email for the github, anaconda and pip.
 
 1. See where `pip.ini` file is located|
+<img width="680" alt="pip_config_screenshot" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/58bccb30-b86c-4185-8467-fec58c70ca06">
 
 If none of these files exist make a file C:\Users\username\pip\pip.ini 
 ```
@@ -23,6 +24,7 @@ cd pip
 ```
 4. `notepad pip.ini`
 - this will open notepad and click yes to create a new file
+- make sure you save it as an ini file instead of a text file
 5. Fill the `pip.ini` file with the your information for the following fields.
 
 ```
