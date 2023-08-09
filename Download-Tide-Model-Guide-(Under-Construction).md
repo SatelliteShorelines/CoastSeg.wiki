@@ -138,16 +138,24 @@ Ensure you have Python 3.x installed. The script depends on several Python libra
 ## Configuration
 Before running the script, make sure to set the following configurations as per your requirements:
 
-- `FES_2014_MODEL_PATH`: Path to the FES 2014 tide model, by default attempts to load from `coastseg\tide_model` if you installed the tide_model from step 2 in a different location modify this variable to have the full location to the directory containing the clipped 2014 fes tide model.
+- `RAW_TIMESERIES_FILE_PATH`: Path to a csv file containing the time series created by extracting shorelines with coastseg. This timeseries represents the intersection of each transect with the shoreline extracted from a particular date and time. It is not tidally corrected.
 
 - `CONFIG_FILE_PATH`: Path to the configuration file. This is the `config_gdf.geojson` in the session directory generated when shorelines were extracted
+
+### Optional Configuration Options
+If you didn't install the tide model in the default location you will need to modify the following variables
+
+- `FES_2014_MODEL_PATH`: Path to the FES 2014 tide model, by default attempts to load from `coastseg\tide_model` if you installed the tide_model from step 2 in a different location modify this variable to have the full location to the directory containing the clipped 2014 fes tide model.
+
 
 ### Running the Script
 ```
 cd scripts
 python full_tidal_correction_script.py
 ```
-
+## Results
+`tidal_predictions.csv`: Contains the tide predictions for each datetime in the timeseries csv file given by `RAW_TIMESERIES_FILE_PATH`.
+`"tidally_corrected_time_series.csv"`: Contains the tidally corrected time series data based on the timeseries csv file given by `RAW_TIMESERIES_FILE_PATH`.
 
 ## Credits
 Thank you [DEA-Coastlines](https://github.com/GeoscienceAustrali/dea-coastlines/wiki/Setting-up-tidal-models-for-DEA-Coastlines) for making a guide on how to use pyTMD and [pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) for making a easy to use script to download the AVISO FES 2014 Model.
