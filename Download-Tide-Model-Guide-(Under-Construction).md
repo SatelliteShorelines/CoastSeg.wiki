@@ -150,7 +150,7 @@ To use the script, provide the necessary command-line arguments as described bel
     - Description: Path to the raw timeseries file.
     - Example: `-T "path_to_timeseries_file"`
     - `RAW_TIMESERIES_FILE_PATH`: Path to a csv file containing the time series created by extracting shorelines with coastseg. This timeseries 
-     represents the intersection of each transect with the shoreline extracted from a particular date and time. It is not tidally corrected.
+     represents the intersection of each transect with the shoreline extracted for a particular date and time. It is not tidally corrected.
 
 
 3. **-E (or -e) [REFERENCE_ELEVATION]**
@@ -165,21 +165,26 @@ To use the script, provide the necessary command-line arguments as described bel
 If you didn't install the tide model in the default location you will need to modify the following variables
 
 5. **-P (or -p) [TIDE_PREDICTIONS_FILE_NAME]**
-    - Description: File name for saving the tide predictions.
+    - Description: File name for saving a csv file containing the tide predictions for each date time in the timeseries provided.
+    - By Default this file is named "tidal_predictions.csv"
     - Example: `-P "tidal_predictions.csv"`
 
 6. **-O (or -o) [TIDALLY_CORRECTED_FILE_NAME]**
-    - Description: File name for saving the tidally corrected time series.
+    - Description: File name for saving the tidally corrected time series csv file.
+    - By Default this file is named "tidally_corrected_time_series.csv"
     - Example: `-O "tidally_corrected_time_series.csv"`
 
 7. **-R (or -r) [MODEL_REGIONS_GEOJSON_PATH]**
     - Description: Path to the model regions GeoJSON file.
-    - Example: `-R "path_to_model_regions.geojson"`
-    - `FES_2014_MODEL_PATH`: Path to the FES 2014 tide model, by default attempts to load from `coastseg\tide_model` if you installed the tide_model from 
-     step 2 in a different location modify this variable to have the full location to the directory containing the clipped 2014 fes tide model.
+    - By default the program looks for `tide_regions_map.geojson` in the `scripts` directory
+    - Example: `-R "c:\coastseg\scripts\tide_regions_map.geojson"`
+    - `MODEL_REGIONS_GEOJSON_PATH`: Path to the location of the geojson file containing the regions used to create the clipped tide model in the previous steps. This file is typically located in the scripts directory within coastseg.  "c:\coastseg\scripts\tide_regions_map.geojson"`
+
 8. **-M (or -m) [FES_2014_MODEL_PATH]**
     - Description: Path to the FES 2014 tide model directory.
-    - Example: `-M "path_to_FES_2014_model_directory"`
+    - Example: `-M "c:\coastseg\tide_model"`
+    - `FES_2014_MODEL_PATH`: Path to the FES 2014 tide model, by default attempts to load from `coastseg\tide_model` if you installed the tide_model from 
+       step 3 in a different location modify this variable to have the full location to the directory containing the clipped 2014 fes tide model.
 
 ### Running the script:
 
@@ -190,12 +195,16 @@ cd scripts
 python apply_tidal_correction.py -C "path_to_config" -T "path_to_timeseries" -E 3 -S 2
 ```
 ```
-python apply_tidal_correction.py -E 3 -S 2 -C "C:\development\doodleverse\coastseg\CoastSeg\sessions\fire_island\ID_ham1_datetime08-03-23__10_58_34\config_gdf.geojson" -T "C:\development\doodleverse\coastseg\CoastSeg\sessions\fire_island\ID_ham1_datetime08-03-23__10_58_34\transect_time_series.csv" -P "predictions_file_name" -O "output_file_name" -R "path_to_regions" -M "path_to_model"
+python apply_tidal_correction.py -E 3 -S 2 -C "C:\development\doodleverse\coastseg\CoastSeg\sessions\fire_island\ID_ham1_datetime08-03-23__10_58_34\config_gdf.geojson" -T "C:\development\doodleverse\coastseg\CoastSeg\sessions\fire_island\ID_ham1_datetime08-03-23__10_58_34\transect_time_series.csv"
 ```
-**Example 2: Only Required Parameters**
+**Example 2: All Available Parameters**
 ```bash
 cd scripts
-python your_script_name.py -C "path_to_config" -T "path_to_timeseries" -E 3 -S 2 -P "predictions.csv" -O "corrected.csv" -R "regions.geojson" -M "model_directory"
+python apply_tidal_correction.py -C "path_to_config" -T "path_to_timeseries" -E 3 -S 2 -P "predictions.csv" -O "corrected.csv" -R "regions.geojson" -M "model_directory"
+```
+```bash
+cd scripts
+python apply_tidal_correction.py -E 3 -S 2 -C "C:\development\doodleverse\coastseg\CoastSeg\sessions\fire_island\ID_ham1_datetime08-03-23__10_58_34\config_gdf.geojson" -T "C:\development\doodleverse\coastseg\CoastSeg\sessions\fire_island\ID_ham1_datetime08-03-23__10_58_34\transect_time_series.csv" -P "tidal_predictions.csv" -O "tidally_corrected_time_series.csv" -R "C:\development\doodleverse\coastseg\CoastSeg\scripts\tide_regions_map.geojson" -M "C:\development\doodleverse\coastseg\CoastSeg\tide_model"
 ```
 
 
