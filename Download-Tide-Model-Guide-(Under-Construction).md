@@ -134,25 +134,71 @@ This script provides utilities for modeling tides and correcting time series dat
 
 ## Prerequisites
 Ensure you have Python 3.x installed. The script depends on several Python libraries, including geopandas, pandas, pyTMD, and others. Make sure to install these dependencies before running the script.
+## Usage
 
-## Configuration
-Before running the script, make sure to set the following configurations as per your requirements:
+To use the script, provide the necessary command-line arguments as described below:
 
-- `RAW_TIMESERIES_FILE_PATH`: Path to a csv file containing the time series created by extracting shorelines with coastseg. This timeseries represents the intersection of each transect with the shoreline extracted from a particular date and time. It is not tidally corrected.
+### Parameters:
 
-- `CONFIG_FILE_PATH`: Path to the configuration file. This is the `config_gdf.geojson` in the session directory generated when shorelines were extracted
+1. **-C (or -c) [CONFIG_FILE_PATH]**
+    - Description: Path to the configuration file.
+    - Example: `-C "path_to_config_file"`
+    - `CONFIG_FILE_PATH`: Path to the configuration file. This is the `config_gdf.geojson` in the session directory generated when shorelines were extracted
+
+
+2. **-T (or -t) [RAW_TIMESERIES_FILE_PATH]**
+    - Description: Path to the raw timeseries file.
+    - Example: `-T "path_to_timeseries_file"`
+    - `RAW_TIMESERIES_FILE_PATH`: Path to a csv file containing the time series created by extracting shorelines with coastseg. This timeseries 
+     represents the intersection of each transect with the shoreline extracted from a particular date and time. It is not tidally corrected.
+
+
+3. **-E (or -e) [REFERENCE_ELEVATION]**
+    - Description: Set the reference elevation value. This is a float number.
+    - Example: `-E 3`
+
+4. **-S (or -s) [BEACH_SLOPE]**
+    - Description: Set the beach slope value. This is a float number.
+    - Example: `-S 2`
 
 ### Optional Configuration Options
 If you didn't install the tide model in the default location you will need to modify the following variables
 
-- `FES_2014_MODEL_PATH`: Path to the FES 2014 tide model, by default attempts to load from `coastseg\tide_model` if you installed the tide_model from step 2 in a different location modify this variable to have the full location to the directory containing the clipped 2014 fes tide model.
+5. **-P (or -p) [TIDE_PREDICTIONS_FILE_NAME]**
+    - Description: File name for saving the tide predictions.
+    - Example: `-P "tidal_predictions.csv"`
 
+6. **-O (or -o) [TIDALLY_CORRECTED_FILE_NAME]**
+    - Description: File name for saving the tidally corrected time series.
+    - Example: `-O "tidally_corrected_time_series.csv"`
 
-### Running the Script
-```
+7. **-R (or -r) [MODEL_REGIONS_GEOJSON_PATH]**
+    - Description: Path to the model regions GeoJSON file.
+    - Example: `-R "path_to_model_regions.geojson"`
+    - `FES_2014_MODEL_PATH`: Path to the FES 2014 tide model, by default attempts to load from `coastseg\tide_model` if you installed the tide_model from 
+     step 2 in a different location modify this variable to have the full location to the directory containing the clipped 2014 fes tide model.
+8. **-M (or -m) [FES_2014_MODEL_PATH]**
+    - Description: Path to the FES 2014 tide model directory.
+    - Example: `-M "path_to_FES_2014_model_directory"`
+
+### Running the script:
+
+Use the parameters as described while executing the script. Here's an example usage:
+**Example 1: Only Required Parameter**
+```bash
 cd scripts
-python full_tidal_correction_script.py
+python apply_tidal_correction.py -C "path_to_config" -T "path_to_timeseries" -E 3 -S 2
 ```
+```
+python apply_tidal_correction.py -E 3 -S 2 -C "C:\development\doodleverse\coastseg\CoastSeg\sessions\fire_island\ID_ham1_datetime08-03-23__10_58_34\config_gdf.geojson" -T "C:\development\doodleverse\coastseg\CoastSeg\sessions\fire_island\ID_ham1_datetime08-03-23__10_58_34\transect_time_series.csv" -P "predictions_file_name" -O "output_file_name" -R "path_to_regions" -M "path_to_model"
+```
+**Example 2: Only Required Parameters**
+```bash
+cd scripts
+python your_script_name.py -C "path_to_config" -T "path_to_timeseries" -E 3 -S 2 -P "predictions.csv" -O "corrected.csv" -R "regions.geojson" -M "model_directory"
+```
+
+
 ## Results
 - `tidal_predictions.csv`: Contains the tide predictions for each datetime in the timeseries csv file given by `RAW_TIMESERIES_FILE_PATH`.
 - `"tidally_corrected_time_series.csv"`: Contains the tidally corrected time series data based on the timeseries csv file given by `RAW_TIMESERIES_FILE_PATH`.
