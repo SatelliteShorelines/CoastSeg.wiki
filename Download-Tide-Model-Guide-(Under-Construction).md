@@ -130,11 +130,25 @@ Each region will have the same format as region0 the full list of files is omitt
 ```
 # Tide Correction Script
 ⚠️ You must have run the script to download the FES2014 tide model before attempting to correct tides
-# STEP 0 (Only do this step once)
+This script provides utilities for modeling tides and correcting time series data based on tide predictions.
 
-# STEP 1
-- If you have al
+## Prerequisites
+Ensure you have Python 3.x installed. The script depends on several Python libraries, including geopandas, pandas, pyTMD, and others. Make sure to install these dependencies before running the script.
+
+## Configuration
+Before running the script, make sure to set the following configurations as per your requirements:
+
+- `FES_2014_MODEL_PATH`: Path to the FES 2014 tide model, by default attempts to load from `coastseg\tide_model` if you installed the tide_model from step 2 in a different location modify this variable to have the full location to the directory containing the clipped 2014 fes tide model.
+
+- `CONFIG_FILE_PATH`: Path to the configuration file. This is the `config_gdf.geojson` in the session directory generated when shorelines were extracted
+
+### Running the Script
+```
+cd scripts
+python full_tidal_correction_script.py
+```
 
 
 ## Credits
-Thank you [DEA-Coastlines](https://github.com/GeoscienceAustrali/dea-coastlines/wiki/Setting-up-tidal-models-for-DEA-Coastlines) for making a guide on how to use pyTMD and [pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) for making a easy to use script to download the AVISO FES 2014 Model 
+Thank you [DEA-Coastlines](https://github.com/GeoscienceAustrali/dea-coastlines/wiki/Setting-up-tidal-models-for-DEA-Coastlines) for making a guide on how to use pyTMD and [pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) for making a easy to use script to download the AVISO FES 2014 Model.
+The `model_tides` in this code has been modified and the original function was originally written by Robbi Bishop-Taylor for the `dea-tools` package https://github.com/GeoscienceAustralia/dea-notebooks/blob/develop/Tools/dea_tools/coastal.py#L466-L473
