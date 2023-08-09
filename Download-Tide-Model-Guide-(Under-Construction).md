@@ -24,7 +24,7 @@ To apply tidal correction to your shorelines, you will need to download the fes 
 
 # Step 2: Activate your environment and choose a directory to store your model in
 
-Activate the coastseg environment and go to the directory where you installed coastseg. Create a new directory called 'tide_models'. This new directory will be used to store the downloaded tide models
+Activate the coastseg environment and go to the directory where you installed coastseg. Create a new directory called 'tide_model'. This new directory will be used to store the downloaded tide models
 ```
 cd <location of your coastseg directory>
 mkdir tides_model
@@ -56,10 +56,10 @@ conda install -c conda-forge pyTMD xarray
 1. Change directories to the location of the script `cd C:\Users\Sample\coastseg\scripts`
 - replace `C:\Users\Sample\coastseg` with the location of your coastseg directory
 2. Replace the following template command with your email and the location of your coastseg directory
-`python aviso_fes_tides.py --user <AVISO EMAIL> -D C:\Users\Sample\coastseg\tide_models --load --log --tide FES2014 -G`
+`python aviso_fes_tides.py --user <AVISO EMAIL> -D C:\Users\Sample\coastseg\tide_model --load --log --tide FES2014 -G`
 3. Run the command and wait for the download to finish. See a sample command below
 ```
-python aviso_fes_tides.py --user sample@gmail.com -D C:\Users\Sample\coastseg\tide_models --load --log --tide FES2014 -G
+python aviso_fes_tides.py --user sample@gmail.com -D C:\Users\Sample\coastseg\tide_model --load --log --tide FES2014 -G
 ````
 - When you run this command you will be prompted to enter your AVISO password
 ![image](https://github.com/Doodleverse/CoastSeg/assets/61564689/70c9306a-853c-45d5-8957-fd214c1c7ffd)
@@ -128,6 +128,13 @@ Each region will have the same format as region0 the full list of files is omitt
 
 
 ```
+# Tide Correction Script
+⚠️ You must have run the script to download the FES2014 tide model before attempting to correct tides
+# STEP 0 (Only do this step once)
+
+# STEP 1
+- If you have al
+
 
 ## Credits
 Thank you [DEA-Coastlines](https://github.com/GeoscienceAustrali/dea-coastlines/wiki/Setting-up-tidal-models-for-DEA-Coastlines) for making a guide on how to use pyTMD and [pyTMD](https://pytmd.readthedocs.io/en/latest/api_reference/aviso_fes_tides.html) for making a easy to use script to download the AVISO FES 2014 Model 
