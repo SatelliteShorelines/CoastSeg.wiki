@@ -42,7 +42,7 @@ cd pip
 ```
 4. `notepad pip.ini`
 - this will open notepad and click yes to create a new file
-- make sure you save it as an ini file instead of a text file
+
 5. Fill the `pip.ini` file with the your information for the following fields.
 
 ```
@@ -59,7 +59,16 @@ cd pip
     cert = C:\Users\username\Documents\DOIRootCA2.cer
 
 ```
+<img width="457" alt="example_pip_ini_cmd_prompt" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/21a49a8d-b83e-49ad-9be2-8158f87cc4eb">
+
+
 6. Save the pip.ini
+- Once you have entered the data click `save as` then for the field `Save as type` select `All Files`
+
+<img width="451" alt="save_as_screeenshot" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/2230f1ba-a31e-4e50-aeba-d0a5317472d3">
+
+<img width="464" alt="save_pip_ini_as" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/d88e1d34-1d35-4fa9-93ef-85b951722aaf">
+
 7. Verify the pip.ini file was created successfully by running `DIR`. You should see it listed in directory.
 8. Test if pip is configured correctly
 
