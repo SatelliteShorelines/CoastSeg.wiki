@@ -4,7 +4,7 @@
 
 
 ## Step 1: Install Coastseg
-
+### Phase 1: Create a pip.ini File
 1. See where `pip.ini` file is located|
 <img width="680" alt="pip_config_screenshot" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/58bccb30-b86c-4185-8467-fec58c70ca06">
 
@@ -48,10 +48,18 @@ cd pip
 ```
 6. Save the pip.ini
 7. Verify the pip.ini file was created successfully by running `DIR`. You should see it listed in directory.
+8. Test if pip is configured correctly
 
+Run pip command without ssl warnings, e.g. `pip -v list` or `python -m pip install --upgrade pip`
+- If this doesn't work try using the `--cert` flag along with the path to the cert file. This should tell you whether the cert file will let you download files on your network. If this doesn't work it might mean you don't have the correct cert file.
+```
+pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
 
+```
 
-3. Make a `.condarc` file
+### Phase 2: Create a .condarc File
+
+1. Make a `.condarc` file
 
 Example location : `c:\Users\me\.condarc`
 ```
@@ -62,34 +70,9 @@ ssl_verify: C:\Users\ulastname\Documents\DOIRootCA2.cer
 solver: libmamba
 ```
 
-4. Make a `.gitconfig` file
-Example location: `c:\Users\me\.gitconfig`
-```
-[user]
-name = <your github username>
-email = <your github email>
-[credential]
-	helper = wincred
-[filter "lfs"]
-	clean = git-lfs clean -- %f
-	smudge = git-lfs smudge -- %f
-	process = git-lfs filter-process
-	required = true
-[http]
-	sslCAInfo = C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer
-```
-4. Test if pip is configured correctly
+### Phase 3: Install CoastSeg Normally
 
-Run pip command without ssl warnings, e.g. `pip -v list` or `python -m pip install --upgrade pip`
-- If this doesn't work try using the `--cert` flag along with the path to the cert file. This should tell you whether the cert file will let you download files on your network. If this doesn't work it might mean you don't have the correct cert file.
-```
-pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
-
-```
-
-5. Install CoastSeg with pip normally.
-
-Now that pip is working on your computer you should be able to follow the rest of the installation instructions in the readme located on coastseg's front page.
+Now that pip is working, follow the rest of the installation instructions located on coastseg's front page. https://github.com/Doodleverse/CoastSeg
 
 # Step 2: Configure CoastSeg for a Secure Network
 To use coastseg on a secure network you need to add the location of the certification file for your network in the `certifications.json` file.
