@@ -1,4 +1,4 @@
-
+### ⚠️ You must complete steps 1 & 2  to use coastseg over a secure network ⚠️
 ###  [Step 1: Install CoastSeg](#step-1-install-coastseg)
 ### [Step 2: Configure CoastSeg for a Secure Network](#step-2-configure-coastseg-for-a-secure-network)
 
