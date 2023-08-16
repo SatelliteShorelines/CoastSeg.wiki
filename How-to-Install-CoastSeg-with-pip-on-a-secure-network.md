@@ -4,7 +4,6 @@
 
 
 ## Step 1: Install Coastseg
-When following the examples on this page make sure to replace user first and last name with your first and last name. Also be sure to fill in your user name and email for the github, anaconda and pip.
 
 1. See where `pip.ini` file is located|
 <img width="680" alt="pip_config_screenshot" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/58bccb30-b86c-4185-8467-fec58c70ca06">
