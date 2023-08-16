@@ -70,9 +70,11 @@ cd pip
 <img width="464" alt="save_pip_ini_as" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/d88e1d34-1d35-4fa9-93ef-85b951722aaf">
 
 7. Verify the pip.ini file was created successfully by running `DIR`. You should see it listed in directory.
+<img width="458" alt="DIR_example" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/98df19b5-340d-4c87-9454-53e858612c4a">
+
 8. Test if pip is configured correctly
 
-Run pip command without ssl warnings, e.g. `pip -v list` or `python -m pip install --upgrade pip`
+Run the commands `pip -v list` or `python -m pip install --upgrade pip` to see if any ssl warnings appear. If they do then double check the pip.ini file is not a .txt file
 - If this doesn't work try using the `--cert` flag along with the path to the cert file. This should tell you whether the cert file will let you download files on your network. If this doesn't work it might mean you don't have the correct cert file.
 ```
 pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
