@@ -1,4 +1,17 @@
 ### ⚠️ You must complete steps 1 & 2  to use coastseg over a secure network ⚠️
+### ⚠️ The CoastSeg team is aware of issues with installing CoastSeg's conda dependencies ⚠️
+- if you get an SSL error while running any of the `conda install` commands try the following command
+- ONLY RUN THE PIP INSTALL COMMANDS AFTER CREATING A PIP.INI file [Go to Phase 1: Create a pip.ini File](#phase-1-create-a-pipini-file)
+
+```
+conda config --set ssl_verify False
+conda install -c conda-forge geopandas jupyterlab -y
+pip install coastseg
+pip uninstall h5py -y
+conda install -c conda-forge h5py -y
+conda config --set ssl_verify True
+```
+## Table of Contents
 ###  [Step 1: Install CoastSeg](#step-1-install-coastseg)
 ### [Step 2: Configure CoastSeg for a Secure Network](#step-2-configure-coastseg-for-a-secure-network)
 
