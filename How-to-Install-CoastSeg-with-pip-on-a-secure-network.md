@@ -1,16 +1,33 @@
+### ⚠️The following instructions are valid as of 2023-08-16. If this proposed solution fails for you, please create a new [Issue](https://github.com/Doodleverse/CoastSeg/issues) ⚠️)
+
+### ⚠️ Where possible, we advise you install the initial Coastseg conda environment not over a secure network. If and *ONLY* if that is not possible, please follow the instructions posted below carefully
 ### ⚠️ You must complete steps 1 & 2  to use coastseg over a secure network ⚠️
 ### ⚠️ The CoastSeg team is aware of issues with installing CoastSeg's conda dependencies ⚠️
 - if you get an SSL error while running any of the `conda install` commands try the following command
 - ONLY RUN THE PIP INSTALL COMMANDS AFTER CREATING A PIP.INI file [Go to Phase 1: Create a pip.ini File](#phase-1-create-a-pipini-file)
 
+First, you must temporarily (for a few minutes) disable SSL verification. This should be done only once, when setting up the initial conda environment. If you find yourself having to do this for other instructions listed below and elsewhere, something is wrong and you should either start again from scratch, or raise an Issue if there is a legitimate bug. Coastseg developers are not liable for any unintended effects of ignoring the advice posted here, i.e. leaving `ssl_verify` to be `False` outside of the specific and unique case explained here.
+
 ```
 conda config --set ssl_verify False
+```
+
+Now, you can install the rest of the dependencies. You must do this immediately.
+```
 conda install -c conda-forge geopandas jupyterlab -y
 pip install coastseg
 pip uninstall h5py -y
 conda install -c conda-forge h5py -y
+```
+
+Finally, re-enable SSL verification. You *must* do this *immediately* after installing the conda packages above. If any of the above commands fail for whatever reason, you must also run this command to re-enable SSL. Coastseg developers are not liable for any unintended effects of ignoring the advice posted here, i.e. leaving `ssl_verify` to be `False` outside of the specific and unique case explained here.
+
+```
 conda config --set ssl_verify True
 ```
+
+
+
 ## Table of Contents
 ###  [Step 1: Install CoastSeg](#step-1-install-coastseg)
 ### [Step 2: Configure CoastSeg for a Secure Network](#step-2-configure-coastseg-for-a-secure-network)
