@@ -35,10 +35,9 @@ conda config --set ssl_verify True
 
 ## Step 1: Install Coastseg
 ### Phase 1: Create a pip.ini File
-1. See where `pip.ini` file is located|
-<img width="680" alt="pip_config_screenshot" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/58bccb30-b86c-4185-8467-fec58c70ca06">
-
-If none of these files exist make a file C:\Users\username\pip\pip.ini 
+1. Determine where to create a `pip.ini` file 
+- Run the following command in anaconda prompt to check the paths that pip will attempt to read a pip.ini file from.
+- By default pip will attempt to load from the user configuration.
 ```
 (base) PS C:\Users\dbuscombe> pip config -v list
 For variant 'global', will try loading 'C:\ProgramData\pip\pip.ini'
@@ -57,8 +56,10 @@ Steps to create a pip.ini file
 mkdir pip
 cd pip
 ```
-4. `notepad pip.ini`
+4. Create the `pip.ini` file in the `%APPDATA%/pip` directory
+- Run the command `notepad pip.ini`
 - this will open notepad and click yes to create a new file
+
 
 5. Fill the `pip.ini` file with the your information for the following fields.
 
