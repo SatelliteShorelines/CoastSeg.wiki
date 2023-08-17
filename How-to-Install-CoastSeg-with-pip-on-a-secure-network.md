@@ -35,69 +35,38 @@ conda config --set ssl_verify True
 
 ## Step 1: Install Coastseg
 ### Phase 1: Create a pip.ini File
-1. Determine where to create a `pip.ini` file 
-- Run the following command in anaconda prompt to check the paths that pip will attempt to read a pip.ini file from.
-- By default pip will attempt to load from the user configuration.
-```
-(base) PS C:\Users\dbuscombe> pip config -v list
-For variant 'global', will try loading 'C:\ProgramData\pip\pip.ini'
-For variant 'user', will try loading 'C:\Users\username\pip\pip.ini'
-For variant 'user', will try loading 'C:\Users\username\AppData\Roaming\pip\pip.ini'
-For variant 'site', will try loading 'C:\Users\username\AppData\Local\miniconda3\pip.ini'
-```
-2. Create the `pip.ini` file
+1. Create the pip configuration file
+   -  Tell pip to use the path to your certification file using the following command
 
-Steps to create a pip.ini file
-1. Open anaconda prompt
-2. `cd %APPDATA%`
-3. `cd pip`
-- If the pip directory doesn't exist then run
-```
-mkdir pip
-cd pip
-```
-4. Create the `pip.ini` file in the `%APPDATA%/pip` directory
-- Run the command `notepad pip.ini`
-- this will open notepad and click yes to create a new file
+    ```
+    pip config set global.cert <path to your cert>
+    ```
+    Example:
+    ```
+    pip config set global.cert C:\Users\sfitzpatrick\Documents\DOIRootCA2.cer
+    ```
+2. Read the pip configuration
+   - Run the command `pip config list` to list the contents of the pip configuration file
+   ```
+    (coastseg) C:\Users\uname\Anaconda3>pip config list
+    global.cert='C:\\Users\\uname\\Documents\\DOIRootCA2.cer'
+   ```
+   Example:
+   ```
+   (coastseg) C:\Users\sfitzpatrick\Anaconda3>pip config list
+   global.cert='C:\\Users\\sfitzpatrick\\Documents\\DOIRootCA2.cer'
+   ```
 
+3. Test if pip is configured correctly
 
-5. Fill the `pip.ini` file with the your information for the following fields.
+  - Run the commands `pip -v list` or `python -m pip install --upgrade pip` to see if any ssl warnings appear. If they do then double check the pip.ini 
+  file is not a .txt file
+  - If this doesn't work try using the `--cert` flag along with the path to the cert file. This should tell you whether the cert file will let you 
+  download files on your network. If this doesn't work it might mean you don't have the correct cert file.
+  ```
+  pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
 
-```
-[user]
-	name = User Lastname
-	email = ulastname@gmail.com
-[core]
-	autocrlf = true
-[credential "helperselector"]
-	selected = <no helper>
-[http]
-	sslCAInfo = C:\Users\username\Documents\DOIRootCA2.cer
-[global] 
-    cert = C:\Users\username\Documents\DOIRootCA2.cer
-
-```
-<img width="457" alt="example_pip_ini_cmd_prompt" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/21a49a8d-b83e-49ad-9be2-8158f87cc4eb">
-
-
-6. Save the pip.ini
-- Once you have entered the data click `save as` then for the field `Save as type` select `All Files`
-
-<img width="451" alt="save_as_screeenshot" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/2230f1ba-a31e-4e50-aeba-d0a5317472d3">
-
-<img width="464" alt="save_pip_ini_as" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/d88e1d34-1d35-4fa9-93ef-85b951722aaf">
-
-7. Verify the pip.ini file was created successfully by running `DIR`. You should see it listed in directory.
-<img width="458" alt="DIR_example" src="https://github.com/Doodleverse/CoastSeg/assets/61564689/98df19b5-340d-4c87-9454-53e858612c4a">
-
-8. Test if pip is configured correctly
-
-Run the commands `pip -v list` or `python -m pip install --upgrade pip` to see if any ssl warnings appear. If they do then double check the pip.ini file is not a .txt file
-- If this doesn't work try using the `--cert` flag along with the path to the cert file. This should tell you whether the cert file will let you download files on your network. If this doesn't work it might mean you don't have the correct cert file.
-```
-pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
-
-```
+  ```
 
 ### Phase 2: Create a .condarc File
 
