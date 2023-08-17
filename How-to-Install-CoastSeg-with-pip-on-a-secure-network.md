@@ -45,7 +45,7 @@ conda config --set ssl_verify True
     ```
     pip config set global.cert C:\Users\sfitzpatrick\Documents\DOIRootCA2.cer
     ```
-2. Read the pip configuration
+2. Check the contents of the pip configuration file
    - Run the command `pip config list` to list the contents of the pip configuration file
    ```
     (coastseg) C:\Users\uname\Anaconda3>pip config list
@@ -59,14 +59,14 @@ conda config --set ssl_verify True
 
 3. Test if pip is configured correctly
 
-  - Run the commands `pip -v list` or `python -m pip install --upgrade pip` to see if any ssl warnings appear. If they do then double check the pip.ini 
-  file is not a .txt file
-  - If this doesn't work try using the `--cert` flag along with the path to the cert file. This should tell you whether the cert file will let you 
-  download files on your network. If this doesn't work it might mean you don't have the correct cert file.
+  - Run the command `pip -v list`. If you get no errors then you are done! 🎊 
+  - Did you get errors? If so, run the following command:
   ```
   pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
-
   ```
+ - If this command fails it might mean you don't have the correct location of the cert file or the you have an incorrectly formatted cert file.
+
+  
 
 ### Phase 2: Create a .condarc File
 
