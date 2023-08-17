@@ -1,9 +1,21 @@
 ## :earth_americas: CoastSeg RoadMap
 
-The CoastSeg team has decided to split the CoastSeg development plan into 2 phases. The first phase has been building up the core functionality of coastseg and the second phase will be characterize by adding advanced functionality as well as performance enhancements.
+The CoastSeg team has decided to split the CoastSeg development plan into (at least) 2 phases. The first phase, called V1 for Version 1, has been building up the core functionality of coastseg and the second phase, V2, will be characterize by adding advanced functionality as well as performance enhancements.
 
-### Version 1
----
+### Version 1 (Planned release: September, 2023)
+
+'Core functionality' means:
+
+a) Replicating [CoastSat](https://github.com/kvos/CoastSat) methods for image downloading, shoreline extraction and tidal correction (and often making improvements to these processes along the way) within a web-accessible and "servable" jupyter notebook
+
+b) Additional workflow components that aid experimentation, project framing, and adoption of standardized, reproducible workflows. These include linked databases and workflow 'sessions' for hyperparameter experimentation.
+
+c) Provision of additional/alternative shoreline mapping workflows using deep-learning-based image segmentation models (trained using [Gym](https://github.com/Doodleverse/segmentation_gym) and served via [Zoo](https://github.com/Doodleverse/segmentation_zoo))
+
+We track progress using the [project board](https://github.com/orgs/Doodleverse/projects/5/views/2) and in [issues](https://github.com/Doodleverse/CoastSeg/issues).
+
+#### Major features:
+
 * Global Reference Shorelines
    - CoastSeg provides a database of reference shorelines that are automatically downloaded
 * Transects for the US
@@ -28,8 +40,20 @@ The CoastSeg team has decided to split the CoastSeg development plan into 2 phas
    - CoastSeg will soon provide users with the ability to provide automatic tidal corrections by integrating the pyTMD model
    -  estimate tide for each transect and timestamped image and apply the horizontal correction to each waterline (defined as the location of the waters edge) to convert to a shoreline (where the beach intersects mean sea level, obtained by tidal correction)
 
-### Version 2 ( Under Development)
----
+
+### Version 2 (Planned release: January, 2024)
+
+Will provide 'additional functionality', which can be categorized as follows:
+
+a) More performant shoreline extraction: the goal is fast and accurate shoreline extraction, with known errors. Key goals include 1) outlier detection, 2) faster shoreline extraction, and 3) improved shoreline detection in more diverse settings, e.g. ice, marsh and other vegetation, rocky cliffs, gravel beaches, etc
+
+b) Improved imagery: the goal is to use ML to enhance imagery, where possible. Key goals include 1) image super-resolution, 2) image inpainting, and 3) automated image registration
+
+c) Additional image sources. The initial focus will be on integrating with Planet Labs' Planetscope (3-m) imagery
+
+A major goal is to incorporate more data-driven approaches to shoreline detection using Machine Learning sub-components. We track progress using the [project board](https://github.com/orgs/Doodleverse/projects/5/views/2) and in [issues](https://github.com/Doodleverse/CoastSeg/issues). If you have an idea for a new feature not listed here, please get in touch!
+
+#### Major features:
 * Faster Shoreline Extraction 
 * Faster Image Segmentation
 * Faster Batch Image Downloading
@@ -54,13 +78,6 @@ The CoastSeg team has decided to split the CoastSeg development plan into 2 phas
 * New Frontend?
    - Goal to move away from jupyter potentially for better performance and hosting
 
-## :red_car: Roadmap
 
-The current [CoastSat](https://github.com/kvos/CoastSat) workflow might be summarized thus:
 
-![CoastSatFlow(2)](https://user-images.githubusercontent.com/3596509/153914900-017b02a6-f634-45b4-b1fd-5c66c4d6a1c3.jpg)
-
-In a nutshell, CoastSeg will provide an alternative workflow in a web browser that attempts to streamline the CoastSat workflow, as well as provide additional functionality
-
-![](https://user-images.githubusercontent.com/3596509/153467309-1583e449-1930-462b-815b-2bd37ee68928.png)
 
