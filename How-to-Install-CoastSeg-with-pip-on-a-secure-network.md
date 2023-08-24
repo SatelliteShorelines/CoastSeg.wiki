@@ -58,15 +58,44 @@ conda config --set ssl_verify True
    ```
 
 3. Test if pip is configured correctly
+ 
+Run the command : 
 
-  - Run the command `pip -v list`. If you get no errors then you are done! 🎊 
-  - Did you get errors? If so, run the following command:
+```
+pip -v list
+```
+
+If you get no errors then you are done! 🎊 
+
+Did you get errors? If so, run the following command:
   ```
   pip --cert  C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer -v list
   ```
- - If this command fails it might mean you don't have the correct location of the cert file or the you have an incorrectly formatted cert file.
+ If this command fails it might double check the correct location of the cert file is listed in your command
 
-  
+### What to do if pip fails
+---
+   1. Error Message contains the phrase 'Open SSL Module is not available'
+    ```
+    Can't connect to HTTPS URL because the SSL module is not available
+    ```
+   - **Solution:** Copy the following files from `CONDA_PATH\Library\bin` to `CONDA_PATH\DLLs`
+   ```
+   libcrypto-1_1-x64.*
+   libssl-1_1-x64.*
+   ```
+   - Make sure to copy `libcrypto-1_1-x64.*` and `libssl-1_1-x64.*` to `CONDA_PATH\DLLs` 
+   - `CONDA_PATH` is just the path to your anaconda installation 
+   - Example :  `CONDA_PATH` : `C:\Users\sfitzpatrick\Anaconda3`
+   - Example : `CONDA_PATH\Library\bin`: `C:\Users\sfitzpatrick\Anaconda3\Library\bin`
+   - Example : `CONDA_PATH\DLLs`: `C:\Users\sfitzpatrick\Anaconda3\DLLs`
+   - Original [Credit](https://stackoverflow.com/questions/55185945/any-conda-or-pip-operation-give-ssl-error-in-windows-10) for this solution
+
+
+
+
+
+
 
 ### Phase 2: Create a .condarc File
 
