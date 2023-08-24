@@ -81,6 +81,25 @@ ssl_verify: C:\Users\ulastname\Documents\DOIRootCA2.cer
 solver: libmamba
 ```
 
+### Optional Step (only if you get ssl errors with git)
+ 1. Make a `.gitconfig` file
+- Example location: `c:\Users\me\.gitconfig`
+```
+[user]
+name = ulastname-usgs
+email = ulastname@gmail.com
+[credential]
+	helper = wincred
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[http]
+	sslCAInfo = C:\\Users\\ulastname\\Documents\\DOIRootCA2.cer
+```
+
+
 ### Phase 3: Install CoastSeg Normally
 
 Now that pip is working, follow the rest of the installation instructions located on coastseg's front page. https://github.com/Doodleverse/CoastSeg
