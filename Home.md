@@ -7,24 +7,14 @@
 - [Contribution Guide](https://github.com/SatelliteShorelines/CoastSeg/wiki/Contribution-Guide)
 
 ## What is CoastSeg?
-Coastseg stands for Coastal Segmentation, it is an interactive jupyter notebook for downloading satellite imagery with [CoastSat](https://github.com/kvos/CoastSat) and applying image segmentation models to satellite imagery. CoastSeg provides an interactive interface for drawing Regions of Interest (ROIs) on a map, downloading satellite imagery, loading geojson files, extracting shorelines from satellite imagery, and more.
-
-- A mapping extension for [CoastSat](https://github.com/kvos/CoastSat) using [Segmentation Zoo](https://github.com/Doodleverse/segmentation_zoo) models.
-- An interactive interface to download satellite imagery using CoastSat from Google Earth Engine
-- An interactive interface for extracting shorelines from satellite imagery
-- An interactive interface to apply segmentation models to satellite imagery
+Coastseg stands for Coastal Segmentation, it is an interactive jupyter notebook for Satellite-Derived-Shoreline (SDS) workflows for coastal shoreline mapping. CoastSeg is a web browser tool for framing satellite image data extraction problems. Please refer to the [README](https://github.com/Doodleverse/CoastSeg)
 
 ![gif of map with rectangles on it](https://github.com/SatelliteShorelines/CoastSeg/blob/main/docs/gifs/generate_rois_and_display_area.gif)
 
-CoastSeg is a web browser tool for framing satellite image data extraction problems
-
-* It is an interactive mapping extension for [CoastSat](https://github.com/kvos/CoastSat) using [Segmentation Zoo](https://github.com/Doodleverse/segmentation_zoo) models
-* CoastSeg facilitates satellite-derived shoreline mapping using [CoastSat](https://github.com/kvos/CoastSat) functionality, in a web-browser for greater interactivity and data visualization options, providing a web mapping interface to prepare data downloads, view data, analyze segmentation outputs, and subsequent analyses
-* CoastSeg also facilitates the application of [Segmentation Zoo](https://github.com/Doodleverse/segmentation_zoo) models for customized mapping of coastal landscapes, using deep learning based image segmentation on coastal satellite imagery
 
 ## Highlights
 
-1. CoastSeg will interface with, and extend the functionality of, [CoastSat](https://github.com/kvos/CoastSat) and [CoastSat.Slope](https://github.com/kvos/CoastSat.slope) by
+1. CoastSeg extends the functionality of, [CoastSat](https://github.com/kvos/CoastSat) and [CoastSat.Slope](https://github.com/kvos/CoastSat.slope) by
    - facilitating deep learning based image segmentation on coastal satellite imagery, and
    - providing a web mapping interface to prepare data downloads, view data, analyze segmentation outputs, and subsequent analyses
 
