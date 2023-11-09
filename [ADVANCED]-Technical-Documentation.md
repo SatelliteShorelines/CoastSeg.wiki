@@ -14,3 +14,8 @@ This script is used to merge extracted Shoreline sessions together. This flow ch
 ### CoastSegMap and Map_UI Interaction
 This diagram shows how coastseg_map creates all the possible objects that can be on the map such as ROIs, reference shorelines, a bounding box, etc. and interacts with all the widgets located within map_ui. 
 ![coastseg_map_ui_interaction](https://github.com/Doodleverse/CoastSeg/assets/61564689/74c524dd-2ea4-4e01-a124-32b475c38d83)
+
+### Bounding Box Behavior
+This diagram shows what occurs when a user uploads a bounding box from a file, draws a bounding box on the map, or erases is a bounding box on the map.
+
+![CoastSeg components-BBox drawio](https://github.com/Doodleverse/CoastSeg/assets/61564689/7677fdc2-c4cb-4b89-8767-91f10bfb918e)
