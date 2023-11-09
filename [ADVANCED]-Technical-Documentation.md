@@ -9,3 +9,8 @@ This script is used to merge extracted Shoreline sessions together. This flow ch
 ![Merge Shorelines_transparent drawio](https://github.com/Doodleverse/CoastSeg/assets/61564689/be8e07da-16b5-4c77-985c-20ca2658f92c)
 
 
+## Behavior Diagrams
+---
+### CoastSegMap and Map_UI Interaction
+This diagram shows how coastseg_map creates all the possible objects that can be on the map such as ROIs, reference shorelines, a bounding box, etc. and interacts with all the widgets located within map_ui. 
+![coastseg_map_ui_interaction](https://github.com/Doodleverse/CoastSeg/assets/61564689/74c524dd-2ea4-4e01-a124-32b475c38d83)
