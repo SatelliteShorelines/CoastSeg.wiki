@@ -1,10 +1,11 @@
 # Technical Documentation For Coastseg
 This page is dedicated to hosting all the technical documentation for coastseg it is intended for contributors and developers of coastseg.
 
-# Scripts
+## Scripts
 -----
 This section is dedicated to technical documentation related to all the available scripts.
-
+### Merge Shorelines Script
+This script is used to merge extracted Shoreline sessions together. This flow chart outlines the general steps needed to merge two or more extracted Shoreline sessions together. Things become much more complicated when multiple ROIs overlap as each set of overlapping shorelines that are on the same date must be merged together then added back to the original data frames where the rest of the shorelines that occur on the same dates will be merged.
 ![Merge Shorelines_transparent drawio](https://github.com/Doodleverse/CoastSeg/assets/61564689/be8e07da-16b5-4c77-985c-20ca2658f92c)
 
 
