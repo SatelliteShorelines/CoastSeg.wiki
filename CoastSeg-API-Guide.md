@@ -53,7 +53,14 @@ Note: This script should be run after the first one because it loads the 'sample
    ```bash
      conda activate coastseg
    ```
-2. **Launch the Script**
+2. **Apply Tide Correction (Optional)**
+- Ensure you have downloaded the tide model as per the prerequisites.
+- Uncomment the tide correction section in the script:
+   - make sure to enter the `beach slope` and `reference_elevation` for your site.
+```python
+# coastsegmap.compute_tidal_corrections(roi_ids, beach_slope, reference_elevation)
+```
+3. **Launch the Script**
 - Navigate to the directory containing your script and run:
 ```bash
      python 2_extract_shorelines.py
