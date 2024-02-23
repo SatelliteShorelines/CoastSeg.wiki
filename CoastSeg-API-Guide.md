@@ -7,7 +7,9 @@ This guide provides instructions on how to use the CoastSeg API to download imag
 - Ensure you have the CoastSeg conda environment set up and activated. If not, please follow the setup instructions provided in the CoastSeg documentation.
 - Download the tide model required for tide correction. You can find instructions and download links [here](https://github.com/Doodleverse/CoastSeg/wiki/09.-How-to-Download-and-clip-Tide-Model).
 
-## Running the Script
+## Running the Scripts
+
+### Script 1: Download Imagery and Initial Shoreline Extraction
 
 1. **Activate the CoastSeg Conda Environment:**
    Open your terminal and activate the CoastSeg conda environment by running:
@@ -42,3 +44,21 @@ Replace beach_slope and reference_elevation with the appropriate values for your
 
 Remember, tide correction is optional and should be applied based on your specific requirements and the characteristics of the imagery and region of interest.
 
+### Script 2: Extract Shorelines from a previously downloaded session
+After completing the imagery download and initial extraction, you can proceed with the second script for further shoreline extraction.
+Note: This script should be run after the first one because it loads the 'sample_session1' created by the first script
+
+1. **Activate the CoastSeg Conda Environment:**
+   Open your terminal and activate the CoastSeg conda environment by running:
+   ```bash
+     conda activate coastseg
+   ```
+2. **Launch the Script**
+- Navigate to the directory containing your script and run:
+```bash
+     python 2_extract_shorelines.py
+```
+It performs the following:
+- Loads the session created by the first script.
+- Applies new settings for shoreline extraction.
+- Optionally, applies tide correction (uncomment and configure if needed).
