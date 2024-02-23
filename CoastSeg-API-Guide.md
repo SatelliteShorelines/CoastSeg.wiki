@@ -36,19 +36,6 @@ The script performs the following actions:
 - The script will download imagery to the specified data folder.
 - Extracted shorelines will be saved in the session's directory.
 - Check the terminal for logs and messages indicating the progress and completion of tasks.
-## Applying Tide Correction (Optional)
-To apply tide correction:
-
-1. **Ensure you have downloaded the tide model as per the prerequisites.**
-
-2. **Uncomment the tide correction section in the script:**
-```python
-# coastsegmap.compute_tidal_corrections(roi_ids, beach_slope, reference_elevation)
-```
-Replace beach_slope and reference_elevation with the appropriate values for your region of interest.
-3. **Re-run the script after uncommenting and modifying the tide correction section.**
-
-Remember, tide correction is optional and should be applied based on your specific requirements and the characteristics of the imagery and region of interest.
 
 ### Script 2: Extract Shorelines from a previously downloaded session
 After completing the imagery download and initial extraction, you can proceed with the second script for further shoreline extraction.
@@ -76,4 +63,16 @@ It performs the following:
 - Applies new settings for shoreline extraction.
 - Optionally, applies tide correction (uncomment and configure if needed).
 
-##
+## Applying Tide Correction (Optional)
+To apply tide correction:
+
+1. **Ensure you have downloaded the tide model as per the prerequisites.**
+
+2. **Uncomment the tide correction section in each script:**
+```python
+# coastsegmap.compute_tidal_corrections(roi_ids, beach_slope, reference_elevation)
+```
+Replace beach_slope and reference_elevation with the appropriate values for your region of interest.
+3. **Re-run the script after uncommenting and modifying the tide correction section.**
+
+Remember, tide correction is optional and should be applied based on your specific requirements and the characteristics of the imagery and region of interest.
