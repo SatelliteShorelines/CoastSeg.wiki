@@ -2,6 +2,12 @@
 
 This guide provides instructions on how to use the CoastSeg API to download imagery, extract shorelines, and apply tide correction. 
 
+## Contents
+
+- [Script 1: Download Imagery and Initial Shoreline Extraction](#script-1-download-imagery-and-initial-shoreline-extraction)
+- [Script 2: Extract Shorelines from a previously downloaded session](#script-2-extract-shorelines-from-a-previously-downloaded-session)
+- [Applying Tide Correction (Optional)](#applying-tide-correction-optional)
+
 ## Prerequisites
 
 - Ensure you have the CoastSeg conda environment set up and activated. If not, please follow the setup instructions provided in the CoastSeg documentation.
@@ -69,3 +75,5 @@ It performs the following:
 - Loads the session created by the first script.
 - Applies new settings for shoreline extraction.
 - Optionally, applies tide correction (uncomment and configure if needed).
+
+##
