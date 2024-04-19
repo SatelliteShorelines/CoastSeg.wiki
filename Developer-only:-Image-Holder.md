@@ -1,4 +1,6 @@
 
+![shoreline detection image with cloud breaking shorelines](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/b9bae1d4-6146-49b3-b7da-e5d93b262514)
+
 ![Roi directory contents](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/f4f9f9f1-dc5d-429b-96f7-9400cc9905d1)
 
 
