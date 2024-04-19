@@ -4,6 +4,7 @@
 
 ![load session and tide correct](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/d52a2abc-cb78-46fd-bf84-d4aca80686a4)
 
+![select load session and tide correct](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/581f8b4a-062e-4326-9ae8-0145026fb9ad)
 
 
 ![restart kernel and clear outputs of all cells](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a7d09bcb-6c35-48b2-b28a-a6821881e503)
