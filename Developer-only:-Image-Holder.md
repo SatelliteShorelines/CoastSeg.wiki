@@ -1,4 +1,5 @@
 
+![load session and tide correct](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/d52a2abc-cb78-46fd-bf84-d4aca80686a4)
 
 
 
