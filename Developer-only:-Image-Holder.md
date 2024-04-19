@@ -1,4 +1,7 @@
 
+![warning missing rois loaded from session](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cf79631d-82f5-475e-a0b7-265c8ef07d85)
+
+
 ![config_gdf_qgis](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/0fab574b-3714-46d2-bf78-c3bc9cb0622f)
 
 
