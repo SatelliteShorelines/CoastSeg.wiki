@@ -1,5 +1,9 @@
 
-![image](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/74ee86b6-1fd4-40d6-b237-2bca4a7da074)
+![image download continue and skip](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9a58d341-a2eb-482d-bc99-51714d53cf5c)
+
+
+
+![apply cloud mask](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/74ee86b6-1fd4-40d6-b237-2bca4a7da074)
 
 
 ![image](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/609f223f-c7e8-420a-9b3d-eb75421f0bbc)
