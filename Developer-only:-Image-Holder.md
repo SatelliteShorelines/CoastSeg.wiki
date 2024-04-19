@@ -1,4 +1,8 @@
 
+![bad_ref_sl](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/8067e4b8-b288-4127-863d-3e14c21afdd1)
+
+
+
 ![how to add an id geojson io](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/b5be22e7-722c-4037-aac6-209a4eb692d7)
 
 
