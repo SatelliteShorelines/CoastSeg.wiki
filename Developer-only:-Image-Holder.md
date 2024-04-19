@@ -1,4 +1,7 @@
 
+![Roi directory contents](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/f4f9f9f1-dc5d-429b-96f7-9400cc9905d1)
+
+
 ![preview_images](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/bc820d6e-e56b-429b-9f1c-ca30b1c0d996)
 
 
