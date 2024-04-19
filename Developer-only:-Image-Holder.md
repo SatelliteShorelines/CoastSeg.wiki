@@ -1,4 +1,6 @@
 
+![generate_rois_and_display_area](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/d1971795-fbed-484f-8123-87567058ec3a)
+
 
 ![change_layer_demo](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9c8d65d5-85c8-457b-993c-6dc7122f332f)
 
