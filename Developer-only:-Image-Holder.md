@@ -1,4 +1,7 @@
 
+![masked out clouds](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/461723b9-a4bc-41ec-a5b0-9ecc4eb318f7)
+
+
 ![image download continue and skip](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9a58d341-a2eb-482d-bc99-51714d53cf5c)
 
 
