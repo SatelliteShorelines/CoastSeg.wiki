@@ -1,5 +1,9 @@
 
-![image](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9a9ccfae-96cd-49e9-b2fa-a53c48debfdb)
+
+![load_config_demo](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cfa5a0a5-457d-4015-87c8-fff1c7415a46)
+
+
+![save geojson transects](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9a9ccfae-96cd-49e9-b2fa-a53c48debfdb)
 
 
 ![geojsonio_make_transects](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/fae3919e-c181-4585-8d2a-9ca6dfeb3fc4)
