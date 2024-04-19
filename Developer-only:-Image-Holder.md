@@ -1,4 +1,7 @@
 
+![preview_images](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/bc820d6e-e56b-429b-9f1c-ca30b1c0d996)
+
+
 ![tide model contents](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/2a8f2425-993f-4184-90cf-01b6ff65af4a)
 
 
