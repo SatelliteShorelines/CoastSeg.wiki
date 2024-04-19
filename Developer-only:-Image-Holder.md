@@ -1,4 +1,14 @@
 
+
+![change_layer_demo](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9c8d65d5-85c8-457b-993c-6dc7122f332f)
+
+
+![load_shoreline_transect_demo](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/7b47bc38-6e10-4f3c-93d9-117990cb1fec)
+
+![load_geojson_files_demo](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4fedfb32-b36b-4203-a9af-228f927ca0a8)
+
+
+
 ![select roi id for tide correction](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9e212590-1f1e-4c51-b223-2e49a329a524)
 
 
