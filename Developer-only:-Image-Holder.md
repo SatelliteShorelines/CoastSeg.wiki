@@ -1,5 +1,5 @@
 
-![load session for tide correct](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/454bc452-02e2-4f29-aa16-0459b4ee3dc1)
+
 
 
 ![restart kernel and clear outputs of all cells](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a7d09bcb-6c35-48b2-b28a-a6821881e503)
