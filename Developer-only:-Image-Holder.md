@@ -1,4 +1,7 @@
 
+![select roi id for tide correction](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9e212590-1f1e-4c51-b223-2e49a329a524)
+
+
 ![load session and tide correct](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/d52a2abc-cb78-46fd-bf84-d4aca80686a4)
 
 
