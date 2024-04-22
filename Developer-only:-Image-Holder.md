@@ -1,4 +1,10 @@
 
+![case_study_1_transects](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/76a658cc-d5f9-4fcb-a4a4-9b9a474f4d4c)
+
+![case_study_1_shorelines](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/7723b864-3e47-4a99-ae66-db1a7be9cfa6)
+
+![case_study_1_bbox](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a3e482fa-8498-4ea9-82b6-c8f1edab45ea)
+
 ![case study 1 preview imagery](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/db42fee9-682b-4e15-8470-b97a166e42a8)
 
 
