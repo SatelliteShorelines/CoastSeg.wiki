@@ -1,4 +1,7 @@
 
+![draw_bbox_polygon_remove_back_barrier](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a63f023a-f9a8-4e48-9aca-bfa00dc262ea)
+
+
 ![save_session](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4c881d90-2cfc-4635-805c-229f07f8897e)
 
 ![draw_bbox_polygon](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/39a90e69-19b6-40bf-9a5f-d835d4e3e1b6)
