@@ -1,8 +1,8 @@
 
+![image](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/f7b3e931-b511-4cd7-acbf-5badf0f7d382)
+
 
 ![case_study_1_extracted_shoreline_rel_sl_buffer](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/c16dc3a2-a211-4e9f-85c0-fc144e9d4f83)
-
-
 
 ![case_study_1_transects](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/76a658cc-d5f9-4fcb-a4a4-9b9a474f4d4c)
 
