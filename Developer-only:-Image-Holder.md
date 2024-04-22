@@ -1,4 +1,7 @@
 
+![case_study_1_bad](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/aaba59a9-9523-4419-a80c-9fa860491984)
+
+
 ![roi_id_hover](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/f7b3e931-b511-4cd7-acbf-5badf0f7d382)
 
 
