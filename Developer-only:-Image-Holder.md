@@ -1,4 +1,12 @@
 
+![save_session](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4c881d90-2cfc-4635-805c-229f07f8897e)
+
+![draw_bbox_polygon](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/39a90e69-19b6-40bf-9a5f-d835d4e3e1b6)
+
+
+![draw_bbox](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/6b97866d-c54a-4c67-8383-530208fc643c)
+
+
 ![MASK OFF shoreline detection image with cloud breaking shorelines](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/101e3fe1-14d3-45d7-ac3c-ab02b7fe70e8)
 
 
