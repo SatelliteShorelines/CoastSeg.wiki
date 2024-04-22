@@ -1,5 +1,5 @@
 
-![save_settings_getting-started](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/49e99f8c-bfc8-4015-9215-c7ed8d90b161)
+![save_settings_getting_started](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/49e99f8c-bfc8-4015-9215-c7ed8d90b161)
 
 
 ![save_demo_session](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4340c734-e20d-4149-89c2-11e73d9905d3)
