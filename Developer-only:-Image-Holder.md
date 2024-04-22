@@ -1,4 +1,11 @@
 
+![case_study_1_raw_and_tide_corrected_timeseries_qgis](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a232c79e-eb6c-42c8-bb1c-d90b28dd5d98)
+
+
+
+![case_study_1_raw_timeseries_qgis](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/43a84621-e593-43b9-a535-b9e6d1c64db1)
+
+
 ![case_study_1_tide_correction](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/8091247b-ad1b-4233-b09f-81363dde1202)
 
 
