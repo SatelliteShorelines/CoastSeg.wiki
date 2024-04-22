@@ -1,4 +1,11 @@
 
+![case study 1 session name](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/62759a83-2178-47b9-82b1-edc46933e52e)
+
+
+![case study 1 skipped_downloaded_images](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/2b57bbf2-3dee-4088-b44d-65fd434d0c52)
+
+
+
 ![save_settings_getting_started_circle](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/c14c2e01-bb1f-43d2-b932-b0ccfb82a598)
 
 
