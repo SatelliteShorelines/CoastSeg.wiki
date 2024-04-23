@@ -2,9 +2,6 @@
 ![case_study_2_snow_detection_shoreline_](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/0325919a-b830-482d-bc79-9b55abbc3289)
 
 
-![case_study_2_sea_ice_detection_bad_example](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/59ca3fea-fcee-49ad-9cad-d80350d23618)
-
-
 ![case_study_2_sea_ice_detection_bad_example](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/15272a4b-fb98-42e5-9c76-955de96a6c31)
 
 ![case_study_2_sea_ice_example](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/eaf9ede6-cbed-4760-9225-cf020fc58b4e)
