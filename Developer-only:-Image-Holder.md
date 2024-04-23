@@ -1,7 +1,13 @@
 
+![case_study_2_shoreline_transects_upload](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cd780e5a-39f7-42ba-90ac-d632390c18dc)
+
+![case_study_2_gen_and_download_roi](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/e8755f13-e2ef-45e4-a22f-42a2d46b150a)
+
+
+![case_study_2_bbox_for_ak](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/aa4ca94f-3049-4801-99bc-98fe34b7c671)
+
+
 ![unakleet_site](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/157636ba-c1bc-4628-8d9a-04bef1ca1246)
-
-
 
 
 ![case_study_1_raw_and_tide_corrected_timeseries_qgis](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a232c79e-eb6c-42c8-bb1c-d90b28dd5d98)
