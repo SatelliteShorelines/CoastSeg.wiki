@@ -1,4 +1,7 @@
 
+![case_study_2_timeseries_extracted_shorelines_points](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/8f82e270-92c5-4607-b5d9-475226a04346)
+
+
 ![case_study_2_extracted_shorelines_points_zoomed_in](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9d5d17d7-1a20-4282-a0cb-01fedb6febf5)
 
 
