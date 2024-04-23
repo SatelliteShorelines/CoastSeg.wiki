@@ -1,4 +1,9 @@
 
+![case_study_2_sample_cloud_imgs](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/692b8742-2966-474b-9b41-94f1ff25278f)
+
+
+![case_study_2_bad_cloud](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/de0aedd2-4b9e-4d43-a533-dd31fd77360c)
+
 ![case_study_2_bad_clouds1](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/ae7b6283-6ec5-4931-a56d-a99935815327)
 
 ![case_study_2_bad_clouds2](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cb64bc8a-e1ab-4cfd-95a1-933e5f2ba156)
