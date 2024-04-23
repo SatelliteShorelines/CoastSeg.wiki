@@ -9,6 +9,7 @@
 
 ![case_study_2_sea_ice_bad_sort](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/1559cec9-755a-41a5-b6ba-a87c33992220)
 
+![case_study_2_why_cloud_mask_off](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/3d42653c-54fb-4568-a59c-d5ed75e3d844)
 
 
 ![case_study_2_shoreline_transects_upload](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cd780e5a-39f7-42ba-90ac-d632390c18dc)
