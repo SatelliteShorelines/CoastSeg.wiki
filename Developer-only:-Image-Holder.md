@@ -1,4 +1,12 @@
 
+![case_study_2_bad_clouds1](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/ae7b6283-6ec5-4931-a56d-a99935815327)
+
+![case_study_2_bad_clouds2](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cb64bc8a-e1ab-4cfd-95a1-933e5f2ba156)
+
+
+![case_study_2_why_shoreline_extraction_area_needed_pond](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/8c41a33a-722d-433b-a5da-b6b0667b9078)
+
+
 ![case_study_2_snow_detection_shoreline_](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/0325919a-b830-482d-bc79-9b55abbc3289)
 
 ![case_study_2_clouds_bad_detection](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/1bc345b4-4a68-450d-bc24-e125309b4b1b)
