@@ -1,4 +1,6 @@
 
+![case_study_2_correct_tides](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/19276668-3285-43a8-bfb0-7ca1edb165cd)
+
 ![case_study_2_session](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/be91a824-66ac-4232-8a68-99160eca6ba6)
 
 
