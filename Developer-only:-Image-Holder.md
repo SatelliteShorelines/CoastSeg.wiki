@@ -1,4 +1,14 @@
 
+![case_study_2_extracted_shorelines_points_zoomed_in](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9d5d17d7-1a20-4282-a0cb-01fedb6febf5)
+
+
+![case_study_2_extracted_shorelines_points](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/8030612c-ed83-43bd-92f8-f8bd8c0cf592)
+
+
+
+![case_study_2_config_gdf](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/6141c888-4b27-464d-8a88-27a193ac9502)
+
+
 ![case_study_2_remove_outllier_shorelines](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/00bd9398-1a35-42f0-8c0a-8d2dac09c5c6)
 
 
