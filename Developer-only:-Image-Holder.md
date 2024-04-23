@@ -1,4 +1,11 @@
 
+![case_study_2_sea_ice_example](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/eaf9ede6-cbed-4760-9225-cf020fc58b4e)
+
+
+![case_study_2_sea_ice_bad_sort](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/1559cec9-755a-41a5-b6ba-a87c33992220)
+
+
+
 ![case_study_2_shoreline_transects_upload](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cd780e5a-39f7-42ba-90ac-d632390c18dc)
 
 ![case_study_2_gen_and_download_roi](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/e8755f13-e2ef-45e4-a22f-42a2d46b150a)
