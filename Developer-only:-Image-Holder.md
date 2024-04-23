@@ -1,4 +1,10 @@
 
+![case_study_2_shoreline_detection_folder](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/60047725-e759-4aa7-b2ba-e3100a107c9a)
+
+
+![case_study_2_extract_shorelines](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/36e15597-65fc-4932-be4b-52b0c773fc9d)
+
+
 ![case_study_2_shoreline_extraction_area](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/6c239b43-fdf4-4236-8021-56125b18ee0e)
 
 ![case_study_2_good_shoreline_extraction_area](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/478b38bf-8fae-44b0-a1d8-23570357357f)
