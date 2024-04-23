@@ -1,4 +1,7 @@
 
+![case_study_2_remove_outllier_shorelines](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/00bd9398-1a35-42f0-8c0a-8d2dac09c5c6)
+
+
 ![case_study_2_shoreline_detection_folder](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/60047725-e759-4aa7-b2ba-e3100a107c9a)
 
 
