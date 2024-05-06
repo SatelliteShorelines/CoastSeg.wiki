@@ -1,4 +1,11 @@
 
+![cert_path_screenshot](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/fb1f5b3d-f0be-43ea-9ccf-89c134b90b6f)
+
+
+<img width="451" alt="full_cert_path_ing" src="https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a6147244-b337-4f3a-9659-7b6bf0d3869e">
+
+
+
 ![case_study_2_save_settings](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/b502e062-e518-4d26-8fa7-fe99de489693)
 
 
