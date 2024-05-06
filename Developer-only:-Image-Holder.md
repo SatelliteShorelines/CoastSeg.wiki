@@ -1,4 +1,7 @@
 
+[Create.your.own.transects.in_QGIS.docx](https://github.com/SatelliteShorelines/CoastSeg/files/15227516/Create.your.own.transects.in_QGIS.docx)
+
+
 ![QGIS_create_ref_sl](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4366bcec-c523-4e70-86b6-f5df74b72346)
 
 ![how_to_create_geojson_ref_sl](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/e0e804ea-b9fc-4db7-905c-138e8318d60d)
