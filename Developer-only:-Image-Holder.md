@@ -1,4 +1,11 @@
 
+![how_to_edit_reference_shoreline_map](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/23871592-5ea6-4572-bf03-35a4bcae2cfa)
+
+
+![how_to_load_shorelines](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/f74674ea-6b76-42de-b9aa-79ef8cf9c860)
+
+
+
 ![how_to_auth_google](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/46a55b5e-c744-4b08-9d4f-8e3b84da9cc7)
 
 
