@@ -1,4 +1,11 @@
 
+![QGIS_create_ref_sl](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4366bcec-c523-4e70-86b6-f5df74b72346)
+
+![how_to_create_geojson_ref_sl](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/e0e804ea-b9fc-4db7-905c-138e8318d60d)
+
+![load_ref_sl](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/c725b8a8-9232-4a2b-b58a-209cf97dd116)
+
+
 ![config_json_example_screenshot](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cc172608-895d-456b-8789-0725fb338805)
 
 ![config_json_sitename](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/45d2f48e-abe9-4dd7-bcd0-8253092c6613)
