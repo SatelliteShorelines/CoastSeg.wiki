@@ -1,4 +1,7 @@
 
+![how_to_auth_google](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/46a55b5e-c744-4b08-9d4f-8e3b84da9cc7)
+
+
 ![cert_path_screenshot](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/fb1f5b3d-f0be-43ea-9ccf-89c134b90b6f)
 
 
