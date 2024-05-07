@@ -1,3 +1,5 @@
+## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website](https://satelliteshorelines.github.io/CoastSeg/)
+
 
 [Create.your.own.transects.in_QGIS.docx](https://github.com/SatelliteShorelines/CoastSeg/files/15227516/Create.your.own.transects.in_QGIS.docx)
 
