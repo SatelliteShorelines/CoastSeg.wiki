@@ -1,5 +1,14 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website](https://satelliteshorelines.github.io/CoastSeg/)
 
+![select_shoreline_extraction_Area4](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4fa41590-dbdb-46d7-a38f-4ec8b136da21)
+
+
+![shoreline_extraction_Area](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/c2470bed-ef4c-4f94-9ae9-b4ec8ba6e813)
+![draw_shoreline_extraction_area_tools](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/1e796685-ee6f-4653-a38a-95f69a86b696)
+![shoreline_extraction_area_with_shorelines](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/5de6ef78-98c3-450e-b407-45fa5118060b)
+![remove shoreline extraction area](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/d011338b-894e-40e7-9b79-a127485c8fdc)
+
+
 ![prdict-tide_script](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4ce506c2-403e-44e7-9ecd-6a4a4898b870)
 
 
