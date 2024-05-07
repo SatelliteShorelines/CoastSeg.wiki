@@ -1,5 +1,27 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website](https://satelliteshorelines.github.io/CoastSeg/)
 
+![prdict-tide_script](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4ce506c2-403e-44e7-9ecd-6a4a4898b870)
+
+
+![apply_tide_correction_btn](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/5cef576a-3a57-4e40-804f-b3eb3bdaa6bf)
+
+
+![activate_coastseg_tide-Model_download](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9706d481-5538-456d-8c79-b80d0c27b055)
+
+
+![aviso_select_product](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/d1aa062e-d4f6-40a1-8dea-efa23c6ac386)
+
+
+![aviso_signup_page](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/26118c1c-87a0-4754-85f0-ee9d141f3fcf)
+
+![clip_tide_model](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/abba33ae-1c63-4c48-be14-4e51e8224870)
+
+![download_tide_model_notebook](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/eecae8d2-cb5e-4e50-a587-3260ff9469b7)
+
+![use_tide_model_script](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4e858552-6869-4511-8a87-5caa0f12dd38)
+
+![download_tide_model_select_product](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a475fe2c-38b7-4337-9e10-90bf7cd115bb)
+
 
 [Create.your.own.transects.in_QGIS.docx](https://github.com/SatelliteShorelines/CoastSeg/files/15227516/Create.your.own.transects.in_QGIS.docx)
 
