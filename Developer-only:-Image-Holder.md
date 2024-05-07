@@ -1,5 +1,18 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website](https://satelliteshorelines.github.io/CoastSeg/)
 
+![shoreline_buffer](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/39312caf-ceaf-4a3e-85a2-843ac80c45a6)
+![cloud_dis](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/539ba73d-5430-44b8-8f07-9032862a0ea3)
+![beach_area](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/70799078-4983-4b07-84d2-e7186d4745d1)
+![settings](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/cb578710-2382-4e01-bef2-9fc9df2f02b9)
+
+
+![cloudy_imgs](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/c0c00983-29a3-427d-bffe-6d4ee02f2f2a)
+![masked_out_clouds](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/39529ab1-33d6-4ef8-a2b4-5d80ec92cdbf)
+![bad_img_too_small](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/949f11d7-64e5-4886-aee9-f6aec296ea39)
+
+![remove_selected_rois_load_shoreline](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9437c93d-096a-4a01-b0fd-9a97d228e8bd)
+
+
 ![select_shoreline_extraction_Area4](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4fa41590-dbdb-46d7-a38f-4ec8b136da21)
 
 
@@ -11,6 +24,7 @@
 
 ![prdict-tide_script](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/4ce506c2-403e-44e7-9ecd-6a4a4898b870)
 
+![how_to_load_default_sl](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/c26b14a8-fef9-462c-8ed5-cad93f1f3d25)
 
 ![apply_tide_correction_btn](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/5cef576a-3a57-4e40-804f-b3eb3bdaa6bf)
 
