@@ -2,6 +2,8 @@
 
 ![raw_timeseries_merged.csv](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/39f6f725-481b-48f8-8be4-4829939107d8)
 
+![tidally_corrected_timeseries_merged.csv](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/a8e03dcb-0681-4f98-b122-6894652e4f61)
+
 
 ![shoreline_buffer](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/39312caf-ceaf-4a3e-85a2-843ac80c45a6)
 ![cloud_dis](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/539ba73d-5430-44b8-8f07-9032862a0ea3)
