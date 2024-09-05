@@ -1,5 +1,8 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website](https://satelliteshorelines.github.io/CoastSeg/)
 
+![pop_up](https://github.com/user-attachments/assets/0a864add-4d20-4f2d-a75b-2333297276af)
+
+
 ![enabled_api](https://github.com/user-attachments/assets/75ffb6d7-083c-4321-9caf-983505f6e2ec)
 
 
