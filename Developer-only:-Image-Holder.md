@@ -1,5 +1,8 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website](https://satelliteshorelines.github.io/CoastSeg/)
 
+![how to release a conda package merge pull request](https://github.com/user-attachments/assets/b096e3b2-f200-4ca8-932b-05f511e79226)
+
+
 ![gee id in notebook side by side](https://github.com/user-attachments/assets/3b291e2f-e772-4865-bd61-d5695295ff13)
 
 
