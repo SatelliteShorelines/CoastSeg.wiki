@@ -2,7 +2,7 @@
 
 ![install conda in miniforge](https://github.com/user-attachments/assets/9a6b9cde-f82f-4395-85fd-720ef986b00f)
 
-![open miniforge](https://github.com/user-attachments/assets/15ebba8f-8c57-4172-8786-3f9744b9ef9d)
+![miniforg_terminal](https://github.com/user-attachments/assets/11e05395-2165-4986-bc67-10d51e79c27b)
 
 
 (https://satelliteshorelines.github.io/CoastSeg/)
