@@ -1,4 +1,11 @@
-## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website](https://satelliteshorelines.github.io/CoastSeg/)
+## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
+
+![install conda in miniforge](https://github.com/user-attachments/assets/9a6b9cde-f82f-4395-85fd-720ef986b00f)
+
+![open miniforge](https://github.com/user-attachments/assets/15ebba8f-8c57-4172-8786-3f9744b9ef9d)
+
+
+(https://satelliteshorelines.github.io/CoastSeg/)
 
 ![how to release a conda package merge pull request](https://github.com/user-attachments/assets/b096e3b2-f200-4ca8-932b-05f511e79226)
 
