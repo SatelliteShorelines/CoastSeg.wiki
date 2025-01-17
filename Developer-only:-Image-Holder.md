@@ -1,5 +1,8 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
 
+![FES_products](https://github.com/user-attachments/assets/87d23089-1f46-43c7-bb96-d1850dc7a9c4)
+
+
 ![conda--version](https://github.com/user-attachments/assets/febd08a6-2ea8-4158-aa51-f3b319a778ef)
 
 
