@@ -5,6 +5,7 @@
 ![pixi permission_error](https://github.com/user-attachments/assets/38da7a21-de80-4e10-b278-937c1358e203)
 ![exit coastseg pixi](https://github.com/user-attachments/assets/d52aa046-e734-405c-ac01-9ca413c68942)
 
+![pixi shell ml](https://github.com/user-attachments/assets/3d26ed7e-fe7f-49cd-b5c5-d9e0e2287bf6)
 
 ![pixi install frozen](https://github.com/user-attachments/assets/83d60c87-aaeb-4d3c-b146-96670cf378f6)
 
