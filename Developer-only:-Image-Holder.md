@@ -1,4 +1,13 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
+![pixi shell frozen](https://github.com/user-attachments/assets/c2b459b5-082a-4614-88e7-15afa7de44c9)
+![pixi default env](https://github.com/user-attachments/assets/83920c04-1182-479f-9bcc-ba97a1a7ad33)
+
+![pixi permission_error](https://github.com/user-attachments/assets/38da7a21-de80-4e10-b278-937c1358e203)
+![exit coastseg pixi](https://github.com/user-attachments/assets/d52aa046-e734-405c-ac01-9ca413c68942)
+
+
+![pixi install frozen](https://github.com/user-attachments/assets/83d60c87-aaeb-4d3c-b146-96670cf378f6)
+
 
 ![FES_products](https://github.com/user-attachments/assets/87d23089-1f46-43c7-bb96-d1850dc7a9c4)
 
