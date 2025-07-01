@@ -456,3 +456,12 @@
 
 ![ref_sl_too_small](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/d3b8a195-c038-4a47-93ce-f1659958d586)
 ![ref_sl_fixed](https://github.com/SatelliteShorelines/CoastSeg/assets/61564689/9287fd96-6010-49fb-9cfb-63ae0b240818)
+
+![drop_int_points](https://github.com/user-attachments/assets/48a09bc7-028a-44f8-a419-f0952dd1decd)
+![output_epsg](https://github.com/user-attachments/assets/eb95a46d-fc9e-4983-a7b5-68eb8e1e772a)
+![output_epsg_config](https://github.com/user-attachments/assets/76d9a0ab-1037-4150-91c0-956df87f14e8)
+![roi_coverage](https://github.com/user-attachments/assets/281ed8e5-6db0-48f8-8cd3-5abb7d85d27c)
+![save_figure](https://github.com/user-attachments/assets/ecfeeead-97a8-401c-836e-e2690afc141b)
+
+
+
