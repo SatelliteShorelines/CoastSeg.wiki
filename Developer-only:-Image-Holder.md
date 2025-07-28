@@ -1,4 +1,28 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
+|
+![zoo_step4_details](https://github.com/user-attachments/assets/e741a0a6-4e46-4ad7-bb19-a2dcff6b87ce)
+![zoo_step4_run_model](https://github.com/user-attachments/assets/3776be97-5e2b-42c4-a113-9d7245944826)
+![zoo_step4_run_model_pt2](https://github.com/user-attachments/assets/93138876-085e-4511-82b9-0bfa0a7d9df2)
+![zoo_step5](https://github.com/user-attachments/assets/2b88114d-ea56-4f1d-a7c2-edb00fc38d7e)
+![zoo_time_test](https://github.com/user-attachments/assets/93c2c307-b7c6-49f5-8ebe-24f470b5bdff)
+
+![zoo_step4](https://github.com/user-attachments/assets/726ab090-9712-4430-89bd-dec528243212)
+
+![zoo_step3_add_transects](https://github.com/user-attachments/assets/0c624ff2-5234-40e0-a7ee-767f55731d23)
+
+![zoo_step3](https://github.com/user-attachments/assets/d7023052-9c0c-460e-974a-02d38869cc3e)
+
+![zoo_step2](https://github.com/user-attachments/assets/5990ba97-959d-4b36-a9bf-159d96a5fa63)
+
+![zoo_step1](https://github.com/user-attachments/assets/803c1ab2-2687-4eaf-a6a7-8a876aeb0c49)
+
+![zoo_run_cell](https://github.com/user-attachments/assets/f67ccc77-7a59-401e-a0a7-ba15d4fba7cf)
+
+![zoo_rgb_output_example](https://github.com/user-attachments/assets/0be19520-73ec-469c-a86b-10882b8a6d36)
+
+![zoo_otsu](https://github.com/user-attachments/assets/da291475-124b-484c-a499-5b41a10df4ea)
+
+
 ![pixi shell frozen](https://github.com/user-attachments/assets/c2b459b5-082a-4614-88e7-15afa7de44c9)
 ![pixi default env](https://github.com/user-attachments/assets/83920c04-1182-479f-9bcc-ba97a1a7ad33)
 
