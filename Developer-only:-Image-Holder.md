@@ -1,5 +1,11 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
-|
+
+
+<img width="822" height="471" alt="coastseg_overview_shoreline_extraction-overview_diagram" src="https://github.com/user-attachments/assets/951b906a-126b-4d7e-a4f0-a8f40562d33a" />
+
+
+
+
 ![zoo_step4_details](https://github.com/user-attachments/assets/e741a0a6-4e46-4ad7-bb19-a2dcff6b87ce)
 ![zoo_step4_run_model](https://github.com/user-attachments/assets/3776be97-5e2b-42c4-a113-9d7245944826)
 ![zoo_step4_run_model_pt2](https://github.com/user-attachments/assets/93138876-085e-4511-82b9-0bfa0a7d9df2)
