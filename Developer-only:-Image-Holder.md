@@ -1,7 +1,7 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
 
 
-<img width="822" height="471" alt="coastseg_overview_shoreline_extraction-overview_diagram" src="https://github.com/user-attachments/assets/951b906a-126b-4d7e-a4f0-a8f40562d33a" />
+<img width="821" height="473" alt="coastseg_overview_shoreline_extraction_final-Page-1 drawio" src="https://github.com/user-attachments/assets/a7bf611f-8350-430d-a433-3d1638535265" />
 
 
 
