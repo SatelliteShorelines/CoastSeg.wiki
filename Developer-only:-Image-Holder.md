@@ -1,5 +1,8 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
 
+<img width="1276" height="794" alt="tide_regions_default" src="https://github.com/user-attachments/assets/b43b4b35-f026-438b-a2f8-559f89d9c3bd" />
+
+
 
 <img width="821" height="473" alt="coastseg_overview_shoreline_extraction_final-Page-1 drawio" src="https://github.com/user-attachments/assets/a7bf611f-8350-430d-a433-3d1638535265" />
 
