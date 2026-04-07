@@ -1,5 +1,9 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
 
+<img width="1903" height="798" alt="aviso_my_products_page" src="https://github.com/user-attachments/assets/40d2e377-679b-4ec8-a054-6970c484e6c4" />
+
+
+
 <img width="1276" height="794" alt="tide_regions_default" src="https://github.com/user-attachments/assets/b43b4b35-f026-438b-a2f8-559f89d9c3bd" />
 
 
