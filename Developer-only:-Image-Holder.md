@@ -1,5 +1,8 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
 
+<img width="1128" height="602" alt="FES_subscription_under_my_products_page" src="https://github.com/user-attachments/assets/786bc5ee-a5a3-4896-919a-d9f604527486" />
+
+
 <img width="1903" height="798" alt="aviso_my_products_page" src="https://github.com/user-attachments/assets/40d2e377-679b-4ec8-a054-6970c484e6c4" />
 
 
