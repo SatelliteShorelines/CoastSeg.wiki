@@ -1,5 +1,8 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
 
+<img width="1779" height="653" alt="zoo_two_workflow_options_extract_shorelines" src="https://github.com/user-attachments/assets/25a4a0f0-605c-423b-a9b0-d486efd95859" />
+
+
 <img width="1128" height="602" alt="FES_subscription_under_my_products_page" src="https://github.com/user-attachments/assets/786bc5ee-a5a3-4896-919a-d9f604527486" />
 
 
