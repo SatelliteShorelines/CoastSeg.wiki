@@ -1,5 +1,8 @@
 ## Please ignore this page. This page is used to store the images, gifs and docs for the [coastseg website]
 
+<img width="1113" height="895" alt="Screenshot 2026-09-03 114348" src="https://github.com/user-attachments/assets/ca0bdd49-ded8-4d34-b94e-3abd01d8439b" />
+
+
 <img width="1012" height="361" alt="Screenshot 2026-09-03 114444" src="https://github.com/user-attachments/assets/98ceda73-db8a-404a-b28d-9e7beb18c98f" />
 
 
